@@ -263,8 +263,9 @@ BODY = f'''<body id="top" class="no-js">
 <a class="btn btn-s btn-sm touch-only" href="{SMS}">Text Pedro</a>
 </div>
 <p class="desk-only deskphone">Call or text (201) 772-2106</p>
+<p class="desk-only deskphone">Email pedro_torres@torrestechremote.com</p>
 <p class="fine touch-only">Call and Text open on your phone. Email works from a computer or a phone.</p>
-<div class="hero-contact-social"><a aria-label="Email Pedro" class="email-pedro" href="mailto:pedro_torres@torrestechremote.com"><img alt="Pedro Torres" height="38" width="38" src="/img/pedro-official-160.webp"/>Email Pedro</a><div aria-label="Social links" class="social-row">{SOCIAL}</div></div>
+<div class="hero-contact-social"><a aria-label="Email Pedro" class="email-pedro touch-only" href="mailto:pedro_torres@torrestechremote.com"><img alt="Pedro Torres" height="38" width="38" src="/img/pedro-official-160.webp"/>Email Pedro</a><div aria-label="Social links" class="social-row">{SOCIAL}</div></div>
 <p class="fine"><b>Free preview.</b> No payment or credit card required. Just your name, business name, phone and email.</p>
 <div class="hero-chips">
 <div class="chip">Free setup<small>no setup fee</small></div>
@@ -376,7 +377,8 @@ BODY = f'''<body id="top" class="no-js">
 <h2>Hi, I’m Pedro.</h2>
 <p>I run Torres Tech Remote from the Ironbound, Newark. I make every card myself, and in the Ironbound I can come by your shop to set it up with you.</p>
 <p>Send me your business name and I’ll make you a free preview and send you a link to review. You only pay if you like it.</p>
-<div class="cta"><a class="btn btn-p" href="{PREVIEW}" rel="noopener nofollow" target="_blank">Fill in the form →</a><a class="btn btn-s" href="mailto:pedro_torres@torrestechremote.com">Email Pedro</a></div>
+<div class="cta"><a class="btn btn-p" href="{PREVIEW}" rel="noopener nofollow" target="_blank">Fill in the form →</a><a class="btn btn-s touch-only" href="mailto:pedro_torres@torrestechremote.com">Email Pedro</a></div>
+<p class="desk-only deskphone">Email pedro_torres@torrestechremote.com</p>
 <div class="cred"><img src="/comptia-a-certification.7.png" alt="CompTIA A+ Certified" width="52" height="52" loading="lazy"/><div><b>CompTIA A+ Certified</b><span>Certified IT technician. I set up and look after your card myself.</span></div></div>
 </div></div></div></section>
 
@@ -452,9 +454,10 @@ BODY = f'''<body id="top" class="no-js">
 <a class="btn btn-p" href="{PREVIEW}" rel="noopener nofollow" target="_blank">Request your free preview →</a>
 <a class="btn btn-s touch-only" href="tel:+12017722106">Call (201) 772-2106</a>
 <a class="btn btn-s touch-only" href="{SMS}">Text Pedro</a>
-<a class="btn btn-s" href="{MAILTO}">Or email us</a>
+<a class="btn btn-s touch-only" href="{MAILTO}">Or email us</a>
 </div>
 <p class="desk-only deskphone">Call or text (201) 772-2106</p>
+<p class="desk-only deskphone">Email pedro_torres@torrestechremote.com</p>
 <p class="fine touch-only">Call and Text open on your phone. Email works from a computer or a phone.</p>
 <p class="fine">Free preview. No payment or credit card required. Just your name, business name, phone and email to get started.</p>
 <p class="fine">See it live: <a href="https://cards.torrestechremote.com/navalha-barber-co/" rel="noopener" target="_blank">demo card</a> · <a href="https://cards.torrestechremote.com/torres-tech-remote/" rel="noopener" target="_blank">our own card</a></p>
@@ -484,5 +487,6 @@ if "--stdout" in sys.argv:
     sys.exit(0)
 live = "--live" in sys.argv
 out = root / ("index.html" if live else "index-new.html")
-out.write_text(HEAD + BODY, encoding="utf-8")
+import gmail_buttons  # noqa: E402
+out.write_text(gmail_buttons.add(HEAD + BODY), encoding="utf-8")
 print("wrote", out, out.stat().st_size, "bytes")

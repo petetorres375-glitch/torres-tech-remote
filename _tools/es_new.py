@@ -53,6 +53,7 @@ TRANSLATIONS.update({
 "Customers tap the picture at the top of your card and your video plays.": "Sus clientes tocan la imagen de arriba de su tarjeta y se reproduce su video.",
 "Tapping the banner on the Cafecitos Bakery card plays its video": "Al tocar la portada de la tarjeta de Cafecitos Bakery se reproduce su video",
 "Shown on the Cafecitos Bakery card.": "En la tarjeta de Cafecitos Bakery.",
+"Email pedro_torres@torrestechremote.com": "Correo: pedro_torres@torrestechremote.com",
 "Call or text (201) 772-2106": "Llame o envíe un mensaje al (201) 772-2106",
 "Martial Arts School": "Escuela de artes marciales",
 "rings the school": "llama a la escuela",
