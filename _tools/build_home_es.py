@@ -97,7 +97,7 @@ s = "".join(out)
 
 # 4. page-level changes (language, links, head)
 from es_new import PAGE  # noqa: E402
-s = PAGE(s)
+s = PAGE(s).replace("banner-video-en.", "banner-video-es.")  # Spanish card clip
 
 dest = root / ("es/index.html" if "--live" in sys.argv else "es/index-new.html")
 dest.write_text(s, encoding="utf-8")

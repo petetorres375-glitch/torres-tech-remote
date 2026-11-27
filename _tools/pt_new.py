@@ -81,6 +81,11 @@ TRANSLATIONS.update({
 "rings the bakery": "liga para a padaria",
 "Leave a review": "Deixar uma avaliação",
 "opens Google": "abre o Google",
+"A video in your banner": "Um vídeo na sua capa",
+"Customers tap the picture at the top of your card and your video plays.": "Os seus clientes tocam na imagem no topo do cartão e o seu vídeo começa.",
+"Tapping the banner on the Cafecitos Bakery card plays its video": "Ao tocar na capa do cartão da Cafecitos Bakery, o vídeo começa",
+"Shown on the Cafecitos Bakery card.": "No cartão da Cafecitos Bakery.",
+"Call or text (201) 772-2106": "Ligue ou envie SMS para (201) 772-2106",
 "Martial Arts School": "Escola de artes marciais",
 "rings the school": "liga para a escola",
 "Book a free class": "Marcar uma aula grátis",
@@ -235,7 +240,7 @@ def PAGE(s):
     s = s.replace('href="/digital-business-card-for-gyms/"', 'href="/pt/cartao-digital-ginasio/"')
     s = s.replace('href="/go/preview.html"', 'href="/go/preview-pt.html"')
     s = s.replace('https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform', '/go/preview-pt.html')
-    sms = urllib.parse.quote("Olá Pedro, gostaria de uma pré-visualização grátis para o meu negócio: ", safe="")
+    sms = urllib.parse.quote("Olá Pedro, gostaria de uma pré-visualização grátis.\nO meu nome: \nNome do negócio: ", safe="")
     s = re.sub(r'href="sms:\+12017722106\?&amp;body=[^"]*"', 'href="sms:+12017722106?&amp;body=%s"' % sms, s)
     body = ("Olá, gostaria de uma pré-visualização grátis de um cartão de visita digital.\n\nNome do negócio: \nTelefone do negócio: \nE-mail do negócio: \nMorada ou zona: \nHorário: \n"
             "Serviços (e preços, se quiser que sejam mostrados): \nComo os clientes reservam, encomendam ou pedem orçamento (ligação de uma aplicação, ou chamada/mensagem/WhatsApp): \nCores da marca (se houver): \nSite, Instagram ou Facebook (se houver): \n\nAnexe o seu logótipo e algumas fotos, se as tiver.")
