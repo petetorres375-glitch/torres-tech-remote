@@ -125,6 +125,9 @@ alpha = carousel("Alpha Fit Club", "feat-alpha-night.webp", 1133, [
 andrew = carousel("Andrew J. Rodney", "feat-andrew-en.webp", 1019, [
     ("feat-andrew-en.webp", "English"), ("feat-andrew-es.webp", "Spanish")])
 
+cafecitos = carousel("Cafecitos Bakery", "feat-cafecitos-en.webp", 889, [
+    ("feat-cafecitos-en.webp", "English"), ("feat-cafecitos-es.webp", "Spanish")])
+
 rodolfo = carousel("Ironbound TaeKwon-Do", "feat-taekwondo-en.webp", 1003, [
     ("feat-taekwondo-en.webp", "English"), ("feat-taekwondo-es.webp", "Spanish")])
 
@@ -318,6 +321,13 @@ BODY = f'''<body id="top" class="no-js">
 {andrew}
 <p class="langnote">English and Spanish on one card.</p>
 <ul class="chips"><li><b>Text me to book</b> starts a text</li><li><b>Call</b> rings him</li><li><b>WhatsApp</b> opens a chat</li><li><b>Email</b> writes to him</li><li><b>EN / ES</b> switches language</li><li><b>Share</b> send the card</li><li><b>Save contact</b> adds to phone</li><li><b>QR code</b> scan to open</li><li><b>Add to home screen</b> installs like an app</li></ul>
+</div>
+<div class="client">
+<h3>Cafecitos Bakery</h3>
+<p>Bakery &amp; Cafe<br/>Newark, NJ</p>
+{cafecitos}
+<p class="langnote">English and Spanish on one card.</p>
+<ul class="chips"><li><b>Cafecitos Menu</b> shows the menu</li><li><b>Order Here</b> opens Toast pickup</li><li><b>Banner</b> plays a video</li><li><b>Call</b> rings the bakery</li><li><b>Text</b> starts a text</li><li><b>Directions</b> opens the map</li><li><b>Leave a review</b> opens Google</li><li><b>EN / ES</b> switches language</li><li><b>Save contact</b> adds to phone</li></ul>
 </div>
 <div class="client">
 <h3>Ironbound TaeKwon-Do</h3>
