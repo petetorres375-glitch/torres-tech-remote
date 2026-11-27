@@ -184,3 +184,27 @@
   window.addEventListener("resize", update);
   update();
 })();
+
+// Computers: a Copy button beside the shown email address.
+(function () {
+  const lang = document.documentElement.lang.slice(0, 2);
+  const [copy, copied] = { es: ["Copiar", "Copiado ✓"], pt: ["Copiar", "Copiado ✓"] }[lang] || ["Copy", "Copied ✓"];
+  document.querySelectorAll(".deskphone").forEach((line) => {
+    const address = (line.textContent.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/) || [])[0];
+    if (!address || !navigator.clipboard) return;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "copy-btn";
+    button.textContent = copy;
+    button.setAttribute("aria-live", "polite");
+    let timer;
+    button.addEventListener("click", () => {
+      navigator.clipboard.writeText(address).then(() => {
+        button.textContent = copied;
+        clearTimeout(timer);
+        timer = setTimeout(() => { button.textContent = copy; }, 2000);
+      }).catch(() => {});
+    });
+    line.append(" ", button);
+  });
+})();

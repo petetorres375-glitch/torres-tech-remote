@@ -75,7 +75,6 @@ h1 em{font-style:normal;color:var(--orange-text)}
 .sc-left{transform:rotate(-8deg) translate(27px,16px);z-index:1}
 .sc-center{width:43%;height:540px;transform:translateY(-4px);z-index:3;box-shadow:0 24px 65px rgba(36,70,168,.28)}
 .sc-right{transform:rotate(8deg) translate(-27px,16px);z-index:2}
-.showcase-card:hover{transform:translateY(-15px) rotate(0deg);z-index:4}
 .showcase-caption{font-weight:800;color:#475569;font-size:12px;letter-spacing:.06em}
 
 /* strip */
@@ -364,3 +363,16 @@ footer{background:#f8fafc;border-top:1px solid var(--line);padding:48px 0 36px;c
 /* Email buttons on computers open Gmail */
 .desk-btn{display:none!important}
 @media(hover:hover) and (pointer:fine){.desk-btn{display:inline-flex!important;align-items:center}}
+
+.copy-btn{font:inherit;font-size:13px;margin-left:8px;padding:5px 12px;border-radius:9px;border:1px solid #d3dae6;background:#fff;color:var(--ink);cursor:pointer;vertical-align:middle}
+.copy-btn:hover{border-color:var(--navy)}
+
+.emailline{overflow-wrap:anywhere}
+
+.cta-band .hero-contact-social,.cta-band .cta-2{justify-content:center}
+
+/* "Prefer to talk?" box: centered like the bottom section; its links keep their own button styles */
+.talk-box .cta-2,.talk-box .hero-contact-social{justify-content:center}
+.talk-box .email-pedro,.talk-box .btn,.talk-box .social-link{color:var(--ink);text-decoration:none}
+
+#example{scroll-margin-top:90px}

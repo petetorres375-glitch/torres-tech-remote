@@ -110,7 +110,7 @@ def build_page(niche, lang, page, copy, alternates=""):
         "alternates": alternates,
         "problem_html": problem_html(page.get("problem")),
         "cta_url": esc(copy["cta_url"]),
-        "sms_url": copy["sms_url"], "desk_phone": esc(copy["desk_phone"]), "desk_email": esc(copy["desk_email"]),
+        "sms_url": copy["sms_url"],
         "sms_label": esc(copy["sms_label"]),
         "sms_hint": esc(copy["sms_hint"]),
         "options_html": options_html(copy),
@@ -143,6 +143,23 @@ def build_page(niche, lang, page, copy, alternates=""):
 
 
 NEW_PARTS = {"en": ("index-new.html", "/"), "es": ("es/index-new.html", "/es/"), "pt-PT": ("pt/index-new.html", "/pt/")}
+
+
+def home_contact(lang, cta_url):
+    """The home page's buttons, number, email and social block, so gym pages match it.
+    Keeps the gym page's own preview form link."""
+    h = open(os.path.join(ROOT, NEW_PARTS[lang][0]), encoding="utf-8").read()
+    block = h[h.index('<div class="cta">'):h.index('<div class="hero-chips">')].strip()
+    # The home demo is a barber shop; gym pages point to the Alpha Fit screenshot on the page instead.
+    block, n = re.subn(r'href="https://cards\.torrestechremote\.com/navalha-barber-co/"[^>]*', 'href="#example"', block)
+    assert n == 1, "demo card link not found"
+    return re.sub(r'(<a class="btn btn-p" href=")[^"]*', lambda m: m.group(1) + esc(cta_url), block, count=1)
+
+
+def home_talk(lang):
+    """The home page's "Prefer to talk?" box, shown under the gym page price options."""
+    h = open(os.path.join(ROOT, NEW_PARTS[lang][0]), encoding="utf-8").read()
+    return re.search(r'<div class="talk talk-box">.*?class="desk-only fine">[^<]*</p>\s*</div>', h, re.S).group(0)
 
 
 def home_parts(lang, pages):
@@ -262,7 +279,7 @@ def build_page_new_html(lang, page, copy, pages):
     ex = page.get("example")
     example = ""
     if ex:
-        example = ('<section class="gsec soft"><div class="wrap"><div class="gex">'
+        example = ('<section class="gsec soft" id="example"><div class="wrap"><div class="gex">'
                    f'<img src="/{esc(ex["image"])}" alt="{esc(ex["alt"])}" loading="lazy" width="230"/><p>{esc(ex["caption"])}</p></div></div></section>')
     # One card per phone (iPhone, Android), each with numbered steps for every task.
     oses = []
@@ -289,9 +306,9 @@ def build_page_new_html(lang, page, copy, pages):
                     f'<a class="btn btn-p" href="{esc(href)}" rel="noopener nofollow" target="_blank">{esc(cta)}</a></div>')
     values = {
         "lang": lang, "url": url, "alternates": hreflang(pages), "faq_json": faq_json,
-        "nav_html": nav, "footer_html": foot, "problem_html": problem, "example_html": example, "phone_html": phone,
+        "nav_html": nav, "footer_html": foot, "contact_html": home_contact(lang, copy["cta_url"]), "talk_html": home_talk(lang), "problem_html": problem, "example_html": example, "phone_html": phone,
         "soft_buttons": "" if pr else "",
-        "cta_url": esc(copy["cta_url"]), "sms_url": copy["sms_url"], "desk_phone": esc(copy["desk_phone"]), "desk_email": esc(copy["desk_email"]),
+        "cta_url": esc(copy["cta_url"]), "sms_url": copy["sms_url"],
         "buttons_html": buttons_with_photos(page["buttons"], lang),
         "steps_html": steps_with_photos(copy["steps"]),
         "uses_html": uses_with_photos(page["uses"], lang),

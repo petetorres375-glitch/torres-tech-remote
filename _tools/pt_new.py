@@ -86,6 +86,9 @@ TRANSLATIONS.update({
 "Tapping the banner on the Cafecitos Bakery card plays its video": "Ao tocar na capa do cartão da Cafecitos Bakery, o vídeo começa",
 "Shown on the Cafecitos Bakery card.": "No cartão da Cafecitos Bakery.",
 "Email pedro_torres@torrestechremote.com": "E-mail: pedro_torres@torrestechremote.com",
+"Opens in Gmail. Not on Gmail? Copy the address above.": "Abre no Gmail. Não usa Gmail? Copie o endereço acima.",
+"Texting? Please include your business name, your name and your number.": "Vai enviar SMS? Indique o nome do negócio, o seu nome e o seu número.",
+"Prefer to talk?": "Prefere falar?",
 "Call or text (201) 772-2106": "Ligue ou envie SMS para (201) 772-2106",
 "Martial Arts School": "Escola de artes marciais",
 "rings the school": "liga para a escola",
@@ -241,7 +244,7 @@ def PAGE(s):
     s = s.replace('href="/digital-business-card-for-gyms/"', 'href="/pt/cartao-digital-ginasio/"')
     s = s.replace('href="/go/preview.html"', 'href="/go/preview-pt.html"')
     s = s.replace('https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform', '/go/preview-pt.html')
-    sms = urllib.parse.quote("Olá Pedro, gostaria de uma pré-visualização grátis.\nO meu nome: \nNome do negócio: ", safe="")
+    sms = urllib.parse.quote("Olá Pedro, gostaria de uma pré-visualização grátis.\nNome do negócio: \nNome: \nNúmero de telefone: ", safe="")
     s = re.sub(r'href="sms:\+12017722106\?&amp;body=[^"]*"', 'href="sms:+12017722106?&amp;body=%s"' % sms, s)
     body = ("Olá, gostaria de uma pré-visualização grátis de um cartão de visita digital.\n\nNome do negócio: \nTelefone do negócio: \nE-mail do negócio: \nMorada ou zona: \nHorário: \n"
             "Serviços (e preços, se quiser que sejam mostrados): \nComo os clientes reservam, encomendam ou pedem orçamento (ligação de uma aplicação, ou chamada/mensagem/WhatsApp): \nCores da marca (se houver): \nSite, Instagram ou Facebook (se houver): \n\nAnexe o seu logótipo e algumas fotos, se as tiver.")

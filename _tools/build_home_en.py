@@ -20,7 +20,7 @@ IOS_DARK = IOS.replace('fill="currentColor"', 'fill="#141a2b"')
 SOCIAL = '''<a aria-label="Facebook (opens in a new tab)" class="social-link" href="https://www.facebook.com/profile.php?id=61595452617390" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1 .3-2 2-2h2V1.5A23 23 0 0 0 15 1c-3 0-5 2-5 5v3H7v4h3v8z"/></svg></a><a aria-label="Instagram (opens in a new tab)" class="social-link" href="https://www.instagram.com/torrestechremote/" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a><a aria-label="YouTube (opens in a new tab)" class="social-link" href="https://www.youtube.com/@torrestechremote" rel="noopener noreferrer" target="_blank" title="YouTube"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect height="14" rx="4" width="20" x="2" y="5"/><path d="m10 9 5 3-5 3z"/></svg></a><a aria-label="Google review (opens in a new tab)" class="social-link" href="https://g.page/r/CcmkhrdSiKwmEBM/review" rel="noopener noreferrer" target="_blank" title="Google review"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20.5 12.2c0 5-3.4 8.3-8.4 8.3a8.5 8.5 0 1 1 6-14.5l-2.5 2.5a5 5 0 1 0 1.2 5.2H12v-3.3h8.3c.1.6.2 1.1.2 1.8z"/></svg></a>'''
 
 QUOTE_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform"
-SMS = "sms:+12017722106?&amp;body=Hi%20Pedro%2C%20I%27d%20like%20a%20free%20preview.%0AMy%20name%3A%20%0ABusiness%20name%3A%20"
+SMS = "sms:+12017722106?&amp;body=Hi%20Pedro%2C%20I%27d%20like%20a%20free%20preview.%0ABusiness%20name%3A%20%0AName%3A%20%0APhone%20number%3A%20"
 MAILTO = "mailto:pedro_torres@torrestechremote.com?subject=Free%20preview%3A%20digital%20business%20card&amp;body=Hi%2C%20I%27d%20like%20a%20free%20preview%20of%20a%20digital%20business%20card.%0A%0ABusiness%20name%3A%20%0ABusiness%20phone%3A%20%0ABusiness%20email%3A%20%0AAddress%20or%20area%3A%20%0AHours%3A%20%0AServices%20%28and%20prices%2C%20if%20you%20want%20them%20shown%29%3A%20%0AHow%20customers%20book%2C%20order%20or%20get%20a%20quote%20%28app%20link%2C%20or%20call%2Ftext%2FWhatsApp%29%3A%20%0ABrand%20colors%20%28if%20any%29%3A%20%0AWebsite%2C%20Instagram%20or%20Facebook%20%28if%20any%29%3A%20%0A%0APlease%20attach%20your%20logo%20and%20a%20few%20photos%20if%20you%20have%20them."
 PREVIEW = "/go/preview.html"
 
@@ -263,9 +263,11 @@ BODY = f'''<body id="top" class="no-js">
 <a class="btn btn-s btn-sm touch-only" href="{SMS}">Text Pedro</a>
 </div>
 <p class="desk-only deskphone">Call or text (201) 772-2106</p>
-<p class="desk-only deskphone">Email pedro_torres@torrestechremote.com</p>
+<p class="deskphone emailline">Email pedro_torres@torrestechremote.com</p>
+<p class="fine">Texting? Please include your business name, your name and your number.</p>
 <p class="fine touch-only">Call and Text open on your phone. Email works from a computer or a phone.</p>
 <div class="hero-contact-social"><a aria-label="Email Pedro" class="email-pedro touch-only" href="mailto:pedro_torres@torrestechremote.com"><img alt="Pedro Torres" height="38" width="38" src="/img/pedro-official-160.webp"/>Email Pedro</a><div aria-label="Social links" class="social-row">{SOCIAL}</div></div>
+<p class="desk-only fine">Opens in Gmail. Not on Gmail? Copy the address above.</p>
 <p class="fine"><b>Free preview.</b> No payment or credit card required. Just your name, business name, phone and email.</p>
 <div class="hero-chips">
 <div class="chip">Free setup<small>no setup fee</small></div>
@@ -276,9 +278,9 @@ BODY = f'''<body id="top" class="no-js">
 </div>
 <div class="stage"><div class="showcase-head"><span class="showcase-dot"></span> YOUR CARD, YOUR BRAND</div>
 <div class="showcase-cards">
-<a class="showcase-card sc-left" href="https://cards.torrestechremote.com/alpha-fit-club-newark/" rel="noopener" target="_blank" aria-label="Open the Alpha Fit Club card"><img alt="Alpha Fit Club digital card" height="2047" width="469" fetchpriority="high" src="/img/home/hero-alpha.webp"/></a>
-<a class="showcase-card sc-center" href="https://cards.torrestechremote.com/torres-tech-remote/" rel="noopener" target="_blank" aria-label="Open the Torres Tech Remote card"><img alt="Torres Tech Remote's own digital business card" height="1688" width="780" fetchpriority="high" src="/img/business-card-ttr-day.webp"/></a>
-<a class="showcase-card sc-right" href="https://cards.torrestechremote.com/keon-torres/" rel="noopener" target="_blank" aria-label="Open the Keon Torres card"><img alt="Keon Torres digital card" height="2048" width="671" fetchpriority="high" src="/img/home/hero-keon.webp"/></a>
+<div class="showcase-card sc-left"><img alt="Alpha Fit Club digital card" height="2047" width="469" fetchpriority="high" src="/img/home/hero-alpha.webp"/></div>
+<div class="showcase-card sc-center"><img alt="Torres Tech Remote's own digital business card" height="1688" width="780" fetchpriority="high" src="/img/business-card-ttr-day.webp"/></div>
+<div class="showcase-card sc-right"><img alt="Keon Torres digital card" height="2048" width="671" fetchpriority="high" src="/img/home/hero-keon.webp"/></div>
 </div>
 <div class="showcase-caption">Real cards</div></div>
 </div></header>
@@ -290,7 +292,6 @@ BODY = f'''<body id="top" class="no-js">
 <section id="card"><div class="wrap center reveal">
 <div class="eyebrow">What's on your card</div>
 <h2>Everything a customer needs, one tap away.</h2>
-<p class="sub">Tap any card above to try the real thing.</p>
 <div class="grid3 grid4">
 <div class="fc"><div class="feature-photo"><img alt="Alpha Fit Club brand shown on the card" loading="lazy" height="700" width="840" src="/img/home/feat-brand.webp"/></div><h3>Your brand</h3><p>Your logo and brand colors.</p></div>
 <div class="fc"><div class="feature-photo"><img alt="One-tap buttons on a digital card" loading="lazy" height="580" width="840" src="/img/home/feat-buttons.webp"/></div><h3>One-tap buttons</h3><p>Call, text, WhatsApp, email, directions and website buttons.</p></div>
@@ -378,7 +379,8 @@ BODY = f'''<body id="top" class="no-js">
 <p>I run Torres Tech Remote from the Ironbound, Newark. I make every card myself, and in the Ironbound I can come by your shop to set it up with you.</p>
 <p>Send me your business name and I’ll make you a free preview and send you a link to review. You only pay if you like it.</p>
 <div class="cta"><a class="btn btn-p" href="{PREVIEW}" rel="noopener nofollow" target="_blank">Fill in the form →</a><a class="btn btn-s touch-only" href="mailto:pedro_torres@torrestechremote.com">Email Pedro</a></div>
-<p class="desk-only deskphone">Email pedro_torres@torrestechremote.com</p>
+<p class="deskphone emailline">Email pedro_torres@torrestechremote.com</p>
+<p class="desk-only fine">Opens in Gmail. Not on Gmail? Copy the address above.</p>
 <div class="cred"><img src="/comptia-a-certification.7.png" alt="CompTIA A+ Certified" width="52" height="52" loading="lazy"/><div><b>CompTIA A+ Certified</b><span>Certified IT technician. I set up and look after your card myself.</span></div></div>
 </div></div></div></section>
 
@@ -457,7 +459,9 @@ BODY = f'''<body id="top" class="no-js">
 <a class="btn btn-s touch-only" href="{MAILTO}">Or email us</a>
 </div>
 <p class="desk-only deskphone">Call or text (201) 772-2106</p>
-<p class="desk-only deskphone">Email pedro_torres@torrestechremote.com</p>
+<p class="deskphone emailline">Email pedro_torres@torrestechremote.com</p>
+<p class="fine">Texting? Please include your business name, your name and your number.</p>
+<p class="desk-only fine">Opens in Gmail. Not on Gmail? Copy the address above.</p>
 <p class="fine touch-only">Call and Text open on your phone. Email works from a computer or a phone.</p>
 <p class="fine">Free preview. No payment or credit card required. Just your name, business name, phone and email to get started.</p>
 <p class="fine">See it live: <a href="https://cards.torrestechremote.com/navalha-barber-co/" rel="noopener" target="_blank">demo card</a> · <a href="https://cards.torrestechremote.com/torres-tech-remote/" rel="noopener" target="_blank">our own card</a></p>
@@ -481,6 +485,18 @@ BODY = f'''<body id="top" class="no-js">
 </body>
 </html>
 '''
+
+# The bottom "See your card before you pay" box uses the same buttons and lines as the top of the page.
+_hero = BODY[BODY.index('<div class="cta">'):BODY.index('<div class="hero-chips">')]
+_start = BODY.index('<div class="cta">', BODY.index('<div class="cta-band">'))
+_end = BODY.index('<p class="fine">See it live:', _start)
+BODY = BODY[:_start] + _hero + BODY[_end:]
+
+# "Prefer to talk?" under the multi-location options uses the same contact lines.
+_contact = _hero[_hero.index('<div class="cta-2">'):_hero.index('<p class="fine"><b>Free preview.</b>')]
+_start = BODY.index('<p class="talk">Prefer to talk?')
+_end = BODY.index('</p>', _start) + len('</p>')
+BODY = BODY[:_start] + '<div class="talk talk-box"><p><b>Prefer to talk?</b></p>' + _contact + '</div>' + BODY[_end:]
 
 if "--stdout" in sys.argv:
     sys.stdout.write(HEAD + BODY)
