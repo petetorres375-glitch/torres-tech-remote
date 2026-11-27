@@ -27,7 +27,10 @@ RAW = [
 ]
 TRANSLATIONS.update({
 "Video: on an iPhone, open the card in Safari, tap Add to home screen on the card, tap Share, tap Add to Home Screen, tap Add, and the card's icon appears on the home screen": "Vídeo: num iPhone, abra o cartão no Safari, toque em Adicionar ao ecrã principal no cartão, toque em Partilhar, toque em Adicionar ao ecrã principal, toque em Adicionar, e o ícone do cartão aparece no ecrã principal",
-"Pricing": "Preços", "FAQ": "Perguntas frequentes", "Languages": "Idiomas",
+"Pricing": "Preços", "FAQ": "Perguntas frequentes",
+"Why pay monthly when free card apps exist?": "Porquê pagar por mês se há aplicações gratuitas?",
+"With most free apps, you design and update the card yourself. Here I make it for you, and hosting includes unlimited changes to your hours, prices, photos and links.": "Com a maioria das aplicações gratuitas, é você que tem de criar e atualizar o cartão. Aqui sou eu que o faço por si, e o alojamento inclui alterações ilimitadas aos horários, preços, fotografias e ligações.",
+ "Languages": "Idiomas",
 "Design & setup": "Conceção e criação", "Hosting & updates": "Alojamento e atualizações",
 "Show all": "Ver todas",
 "Email Pedro": "E-mail ao Pedro",

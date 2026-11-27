@@ -133,6 +133,7 @@ rodolfo = carousel("Ironbound TaeKwon-Do", "feat-taekwondo-en.webp", 1003, [
 
 FAQ = [
     ("What does it cost?", 'Design and setup are free. You pay $10 per month for hosting and updates, or $100 per year (2 months free). Up to 3 free previews before you pay. For several locations or employees, request a custom quote <a href="#teams">here</a>.'),
+    ("Why pay monthly when free card apps exist?", 'With most free apps, you design and update the card yourself. Here I make it for you, and hosting includes unlimited changes to your hours, prices, photos and links.'),
     ("Which languages can my card show?", 'Up to 3 of 25 languages, like Spanish, Portuguese, Chinese, Japanese and Arabic. See the <a href="#languages">full list</a>.'),
     ("Do my customers need to download an app?", 'No. The card opens from its link or QR code. Customers can also save it to their home screen like an app, no app store. On Android, open it in Chrome and tap <b>Add to home screen</b>, then <b>Install</b>. On iPhone or iPad, open it in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>. <a href="#install">See the steps</a>.'),
     ("Can customers book, order or get a quote from my card?", 'Yes. Your card’s main button, like Book now, Order online or Get a quote, opens the booking, ordering or quote page you already use, such as Square, Booksy, OpenTable or DoorDash. Or it can call, text or WhatsApp you. It works for barbers and salons, cafés and restaurants, contractors, pest control and more.'),
@@ -503,6 +504,6 @@ if "--stdout" in sys.argv:
     sys.exit(0)
 live = "--live" in sys.argv
 out = root / ("index.html" if live else "index-new.html")
-import gmail_buttons  # noqa: E402
-out.write_text(gmail_buttons.add(HEAD + BODY), encoding="utf-8")
+import gmail_buttons, faq_schema  # noqa: E402
+out.write_text(faq_schema.add(gmail_buttons.add(HEAD + BODY)), encoding="utf-8")
 print("wrote", out, out.stat().st_size, "bytes")

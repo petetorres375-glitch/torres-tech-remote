@@ -94,6 +94,8 @@ TRANSLATIONS.update({
 "Su tarjeta de presentación en el teléfono de sus clientes. Instalación gratis, vista previa gratis.": "Your business card on your customers' phones. Free setup, free preview.",
 "Pricing": "Precios",
 "FAQ": "Preguntas frecuentes",
+"Why pay monthly when free card apps exist?": "¿Por qué pagar cada mes si hay aplicaciones gratis?",
+"With most free apps, you design and update the card yourself. Here I make it for you, and hosting includes unlimited changes to your hours, prices, photos and links.": "Con la mayoría de las aplicaciones gratis, usted tiene que diseñar y actualizar la tarjeta. Aquí yo la hago por usted, y el alojamiento incluye cambios ilimitados de horarios, precios, fotos y enlaces.",
 "Languages": "Idiomas",
 "Design & setup": "Diseño e instalación",
 "Hosting & updates": "Alojamiento y actualizaciones",
