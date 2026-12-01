@@ -68,7 +68,7 @@ def options_html(copy):
     out = []
     for title, price, desc, cta, link in copy["price_options"]:
         quote = link == "QUOTE"
-        href = QUOTE_URL if quote else link
+        href = copy.get("quote_url", QUOTE_URL) if quote else link
         extra = ' target="_blank" rel="noopener nofollow"' if quote else ""
         out.append(f'<div class="opt"><h3>{esc(title)}</h3><p class="pr">{esc(price)}</p>'
                    f'<p>{esc(desc)}</p><a class="btn" href="{esc(href)}"{extra}>{esc(cta)}</a></div>')
@@ -301,7 +301,7 @@ def build_page_new_html(lang, page, copy, pages):
     opts = []
     for title, price, desc, cta, link in copy["price_options"]:
         quote = link == "QUOTE"
-        href = QUOTE_URL if quote else link
+        href = copy.get("quote_url", QUOTE_URL) if quote else link
         opts.append(f'<div class="gcard"><h3>{esc(title)}</h3><p class="gprice">{esc(price)}</p><p>{esc(desc)}</p>'
                     f'<a class="btn btn-p" href="{esc(href)}" rel="noopener nofollow" target="_blank">{esc(cta)}</a></div>')
     values = {

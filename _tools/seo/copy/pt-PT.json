@@ -89,9 +89,10 @@
    "Orçamento à medida",
    "Uma ligação e um código QR para cada unidade. O negócio paga todos os cartões.",
    "Pedir um orçamento",
-   "/go/preview-pt.html"
+   "QUOTE"
   ]
  ],
+ "quote_url": "https://docs.google.com/forms/d/e/1FAIpQLSe4Upz7thVcWZaIkdPwykp7KsVPrH7bGmrIb3CVINgFDHOrlA/viewform",
  "price_note": "Os orçamentos à medida são para várias unidades e cartões de equipa, onde o negócio paga todos os cartões. A instalação é grátis.",
  "sms_url": "sms:+12017722106?&amp;body=Ol%C3%A1%20Pedro%2C%20gostaria%20de%20uma%20pr%C3%A9-visualiza%C3%A7%C3%A3o%20gr%C3%A1tis.%0ANome%20do%20neg%C3%B3cio%3A%20%0ANome%3A%20%0AN%C3%BAmero%20de%20telefone%3A%20",
  "sms_hint": "O texto abre no seu telemóvel.",

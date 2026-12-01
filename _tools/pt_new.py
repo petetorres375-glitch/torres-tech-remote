@@ -246,7 +246,7 @@ def PAGE(s):
     s = s.replace('/pt/', '/pt/').replace('/es/', '/es/')
     s = s.replace('href="/digital-business-card-for-gyms/"', 'href="/pt/cartao-digital-ginasio/"')
     s = s.replace('href="/go/preview.html"', 'href="/go/preview-pt.html"')
-    s = s.replace('https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform', '/go/preview-pt.html')
+    s = s.replace('https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform', 'https://docs.google.com/forms/d/e/1FAIpQLSe4Upz7thVcWZaIkdPwykp7KsVPrH7bGmrIb3CVINgFDHOrlA/viewform')  # own-language quote form
     sms = urllib.parse.quote("Olá Pedro, gostaria de uma pré-visualização grátis.\nNome do negócio: \nNome: \nNúmero de telefone: ", safe="")
     s = re.sub(r'href="sms:\+12017722106\?&amp;body=[^"]*"', 'href="sms:+12017722106?&amp;body=%s"' % sms, s)
     body = ("Olá, gostaria de uma pré-visualização grátis de um cartão de visita digital.\n\nNome do negócio: \nTelefone do negócio: \nE-mail do negócio: \nMorada ou zona: \nHorário: \n"

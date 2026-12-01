@@ -257,7 +257,7 @@ def PAGE(s):
     s = s.replace('href="/digital-business-card-for-gyms/"', 'href="/es/tarjeta-digital-gimnasio/"')
     # forms and contact messages in Spanish
     s = s.replace('href="/go/preview.html"', 'href="/go/preview-es.html"')
-    s = s.replace('https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform', '/go/preview-es.html')
+    s = s.replace('https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform', 'https://docs.google.com/forms/d/e/1FAIpQLScv4Xs5cI7XQgAdcImag10rkmRdmqBfba8fzm_rkt0tXcFCAQ/viewform')  # own-language quote form
     sms = urllib.parse.quote("Hola Pedro, me gustaría una vista previa gratis.\nNombre del negocio: \nNombre: \nNúmero de teléfono: ", safe="")
     s = re.sub(r'href="sms:\+12017722106\?&amp;body=[^"]*"', 'href="sms:+12017722106?&amp;body=%s"' % sms, s)
     body = ("Hola, me gustaría una vista previa gratis de una tarjeta de presentación digital.\n\nNombre del negocio: \nTeléfono del negocio: \nCorreo del negocio: \nDirección o zona: \nHorario: \n"
