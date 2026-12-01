@@ -101,7 +101,11 @@ s = PAGE(s)
 
 dest = root / ("pt/index.html" if "--live" in sys.argv else "pt/index-new.html")
 import gmail_buttons, faq_schema  # noqa: E402
-dest.write_text(faq_schema.add(gmail_buttons.add(s)), encoding="utf-8")
+page = faq_schema.add(gmail_buttons.add(s))
+if "--live" in sys.argv:
+    import preview_form  # noqa: E402
+    page = preview_form.add(page, "pt")
+dest.write_text(page, encoding="utf-8")
 print("wrote", dest, len(s), "bytes")
 seen = set()
 for kind, t in missing:

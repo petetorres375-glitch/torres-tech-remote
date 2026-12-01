@@ -63,20 +63,32 @@
 .pl{position:absolute;top:12px;left:12px;z-index:2;background:#fff;color:var(--orange-text);font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1;padding:7px 12px;border-radius:999px;box-shadow:0 3px 10px rgba(15,23,42,.18)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como consigo que as pessoas que visitam o meu ginásio marquem uma aula?", "acceptedAnswer": {"@type": "Answer", "text": "Dê-lhes um passo seguinte fácil. Um código QR na sua receção ou no seu folheto abre o seu cartão e, com um toque, abrem a sua página de marcações, ligam-lhe ou escrevem-lhe, ou guardam o seu contacto. O cartão não substitui o seu sistema de marcações, leva as pessoas até lá mais depressa."}}, {"@type": "Question", "name": "Como evito que os meus clientes percam o meu número?", "acceptedAnswer": {"@type": "Answer", "text": "Peça-lhes que toquem em Guardar contacto no seu cartão. O seu ginásio fica diretamente nos contactos do telemóvel, e não precisam de um cartão de papel nem do seu Instagram."}}, {"@type": "Question", "name": "O que é um cartão de visita digital?", "acceptedAnswer": {"@type": "Answer", "text": "É uma página web curta feita para o telemóvel. Abre-se com uma ligação ou um código QR, não é preciso descarregar nada e pode ser adicionada ao ecrã principal como uma aplicação."}}, {"@type": "Question", "name": "Quanto custa?", "acceptedAnswer": {"@type": "Answer", "text": "O design e a instalação são grátis. Depois são $10 por mês ou $100 por ano. Vê uma pré-visualização antes de pagar."}}, {"@type": "Question", "name": "Pode usar a aplicação de marcações que o meu ginásio já tem?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O botão principal pode abrir a sua página de marcações, aulas ou mensalidades. O cartão não substitui esse sistema, leva as pessoas até lá."}}, {"@type": "Question", "name": "Como põem os meus membros o cartão no telemóvel?", "acceptedAnswer": {"@type": "Answer", "text": "Num iPhone ou num telemóvel Android, podem adicionar o cartão ao ecrã principal para abrir como uma aplicação, e guardar o seu contacto com um toque. Enviamos-lhe por e-mail instruções simples passo a passo para iPhone e Android para partilhar com os seus membros, e podemos guiá-lo por telefone ou videochamada."}}, {"@type": "Question", "name": "Os meus treinadores e coaches podem ter o seu próprio cartão?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Cada treinador ou coach pode ter o seu próprio cartão ao mesmo preço do seu, e pedem-no eles próprios. Também podemos fazer um cartão por unidade. Para várias unidades ou um cartão de equipa damos um orçamento à medida, e o negócio paga todos os cartões."}}, {"@type": "Question", "name": "Quem faz as alterações?", "acceptedAnswer": {"@type": "Answer", "text": "Nós, como seu concierge. Envia-nos um e-mail com o que quer mudar, como o horário de uma aula, um preço, uma fotografia ou uma promoção, e atualizamos."}}, {"@type": "Question", "name": "Que idiomas oferece?", "acceptedAnswer": {"@type": "Answer", "text": "Oferecemos 25 idiomas, entre eles português, espanhol, chinês, japonês e árabe. Cada cartão mostra até 3, e cada visitante vê o que corresponde ao idioma do seu telemóvel."}}]}</script>
+<style>
+.pform{display:grid;gap:10px;max-width:440px;margin:24px 0 14px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:18px;text-align:left;scroll-margin-top:90px}
+.cta-band .pform{margin-inline:auto}
+.pform-title{font-size:18px;color:var(--ink)}
+.pform label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--ink)}
+.pform input:not([type=checkbox]){font:inherit;font-size:16px;font-weight:400;width:100%;padding:11px 12px;border:1.5px solid #d3dae6;border-radius:10px}
+.pform .pform-ok{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.pform-ok input{width:18px;height:18px;flex:none}
+.pform p{margin:0;font-size:14px}
+.pform-err{color:#b91c1c}
+.pform-done{font-weight:700;color:var(--ink)}
+</style>
 </head>
 <body id="top">
 <nav class="top"><div class="wrap nav">
 <a class="brand" href="/pt/"><img alt="TTR" src="/img/ttr-monogram.webp" width="61" height="40"/> Torres Tech Remote</a>
 <div class="links"><a href="/pt/#card">O seu cartão</a><a href="/pt/#clients">Cartões reais</a><a href="/pt/#how">Como funciona</a><a href="/pt/#pricing">Preços</a><a href="/pt/#faq">Perguntas</a></div>
-<div class="nav-r"><span class="lang"><a hreflang="en" lang="en" href="/digital-business-card-for-gyms/">EN</a> · <a hreflang="es" lang="es" href="/es/tarjeta-digital-gimnasio/">ES</a> · <b aria-current="page">PT</b></span><a class="btn btn-p btn-sm" href="/go/preview-pt.html" rel="noopener nofollow" target="_blank">Pré-visualização grátis</a></div>
+<div class="nav-r"><span class="lang"><a hreflang="en" lang="en" href="/digital-business-card-for-gyms/">EN</a> · <a hreflang="es" lang="es" href="/es/tarjeta-digital-gimnasio/">ES</a> · <b aria-current="page">PT</b></span><a class="btn btn-p btn-sm" href="#preview-form">Pré-visualização grátis</a></div>
 </div></nav>
 <main>
 <header class="hero"><div class="wrap gh">
 <span class="pill"><i></i> Para ginásios e estúdios de fitness</span>
 <h1>Cartão de visita digital para o seu ginásio</h1>
 <p class="lead">Um cartão de visita digital para ginásios é uma ligação e um código QR. Alguém lê o código QR na sua receção ou num folheto e, com um toque, pode marcar uma aula, escrever-lhe, ligar-lhe ou guardar o seu número.</p>
+<form class="pform" id="preview-form" method="post" target="_blank" data-sent="/go/preview-pt-sent" action="https://docs.google.com/forms/d/e/1FAIpQLSci34r3UKFniEJPr5lT5RY4uCyv5wOJzK1blzPpewtEyOfbTg/formResponse"><b class="pform-title">Peça a sua pré-visualização grátis</b><label>O seu nome<input name="entry.2093905100" type="text" autocomplete="name" required/></label><label>Nome do negócio<input name="entry.1516198487" type="text" autocomplete="organization" required/></label><label>Telefone do negócio<input name="entry.451547875" type="tel" autocomplete="tel" required/></label><label>E-mail do negócio<input name="entry.1128627022" type="email" autocomplete="email" required/></label><label class="pform-ok"><input type="checkbox" name="entry.839754311" value="Compreendo e aceito" required/><span>Compreendo que a pré-visualização é grátis (até 3 pré-visualizações grátis) e que só pago se aprovar o meu cartão.</span></label><button class="btn btn-p" type="submit">Enviar</button><p class="pform-err" role="alert" hidden>Não foi possível enviar. Verifique a sua ligação e tente novamente, ou ligue para (201) 772-2106.</p><p class="pform-done" role="status" hidden>Obrigado! O seu pedido foi enviado. O Pedro entrará em contacto consigo.</p></form>
 <div class="cta">
-<a class="btn btn-p" href="/go/preview-pt.html" rel="noopener nofollow" target="_blank">Quero a minha pré-visualização grátis →</a>
 <a class="btn btn-s" href="#example">Ver o cartão de demonstração</a>
 </div>
 <div class="cta-2">
@@ -113,7 +125,7 @@
 </div></section>
 <section class="gsec soft"><div class="wrap center">
 <h2>Preço</h2>
-<div class="gcards"><div class="gcard"><h3>Um cartão</h3><p class="gprice">$10 por mês</p><p>ou $100 por ano, ou seja, dois meses grátis. Para um negócio.</p><a class="btn btn-p" href="/go/preview-pt.html" rel="noopener nofollow" target="_blank">Pedir a minha pré-visualização grátis</a></div><div class="gcard"><h3>Treinadores e personal trainers</h3><p class="gprice">$10 por mês</p><p>ou $100 por ano. Cada treinador ou coach pode ter o seu próprio cartão, com os seus próprios dados de contacto. Pedem-no eles próprios.</p><a class="btn btn-p" href="/go/preview-pt.html" rel="noopener nofollow" target="_blank">Pedir a minha pré-visualização grátis</a></div><div class="gcard"><h3>Várias unidades</h3><p class="gprice">Orçamento à medida</p><p>Uma ligação e um código QR para cada unidade. O negócio paga todos os cartões.</p><a class="btn btn-p" href="/go/preview-pt.html" rel="noopener nofollow" target="_blank">Pedir um orçamento</a></div></div>
+<div class="gcards"><div class="gcard"><h3>Um cartão</h3><p class="gprice">$10 por mês</p><p>ou $100 por ano, ou seja, dois meses grátis. Para um negócio.</p><a class="btn btn-p" href="#preview-form">Pedir a minha pré-visualização grátis</a></div><div class="gcard"><h3>Treinadores e personal trainers</h3><p class="gprice">$10 por mês</p><p>ou $100 por ano. Cada treinador ou coach pode ter o seu próprio cartão, com os seus próprios dados de contacto. Pedem-no eles próprios.</p><a class="btn btn-p" href="#preview-form">Pedir a minha pré-visualização grátis</a></div><div class="gcard"><h3>Várias unidades</h3><p class="gprice">Orçamento à medida</p><p>Uma ligação e um código QR para cada unidade. O negócio paga todos os cartões.</p><a class="btn btn-p" href="#preview-form">Pedir um orçamento</a></div></div>
 <div class="talk talk-box"><p><b>Prefere falar?</b></p><div class="cta-2">
 <a class="btn btn-s btn-sm touch-only" href="tel:+12017722106">Ligar para (201) 772-2106</a>
 <a class="btn btn-s btn-sm touch-only" href="sms:+12017722106?&amp;body=Ol%C3%A1%20Pedro%2C%20gostaria%20de%20uma%20pr%C3%A9-visualiza%C3%A7%C3%A3o%20gr%C3%A1tis.%0ANome%20do%20neg%C3%B3cio%3A%20%0ANome%3A%20%0AN%C3%BAmero%20de%20telefone%3A%20">Enviar mensagem ao Pedro</a>
@@ -137,8 +149,8 @@
 <div class="cta-band">
 <h2>Veja o seu cartão antes de pagar</h2>
 <p></p>
+<form class="pform" id="preview-form-2" method="post" target="_blank" data-sent="/go/preview-pt-sent" action="https://docs.google.com/forms/d/e/1FAIpQLSci34r3UKFniEJPr5lT5RY4uCyv5wOJzK1blzPpewtEyOfbTg/formResponse"><b class="pform-title">Peça a sua pré-visualização grátis</b><label>O seu nome<input name="entry.2093905100" type="text" autocomplete="name" required/></label><label>Nome do negócio<input name="entry.1516198487" type="text" autocomplete="organization" required/></label><label>Telefone do negócio<input name="entry.451547875" type="tel" autocomplete="tel" required/></label><label>E-mail do negócio<input name="entry.1128627022" type="email" autocomplete="email" required/></label><label class="pform-ok"><input type="checkbox" name="entry.839754311" value="Compreendo e aceito" required/><span>Compreendo que a pré-visualização é grátis (até 3 pré-visualizações grátis) e que só pago se aprovar o meu cartão.</span></label><button class="btn btn-p" type="submit">Enviar</button><p class="pform-err" role="alert" hidden>Não foi possível enviar. Verifique a sua ligação e tente novamente, ou ligue para (201) 772-2106.</p><p class="pform-done" role="status" hidden>Obrigado! O seu pedido foi enviado. O Pedro entrará em contacto consigo.</p></form>
 <div class="cta">
-<a class="btn btn-p" href="/go/preview-pt.html" rel="noopener nofollow" target="_blank">Quero a minha pré-visualização grátis →</a>
 <a class="btn btn-s" href="#example">Ver o cartão de demonstração</a>
 </div>
 <div class="cta-2">
@@ -165,5 +177,21 @@
 </div></footer>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "c60da00970ce404fbd115d07cfea6c99"}' src="https://static.cloudflareinsights.com/beacon.min.js" defer></script><!-- End Cloudflare Web Analytics -->
 <script src="/home.js"></script>
+<script>
+// Preview request form: answers go to the same Google Form (and Sheet) as before, without leaving the page.
+document.querySelectorAll(".pform").forEach(function (f) {
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var btn = f.querySelector("button"), err = f.querySelector(".pform-err");
+    btn.disabled = true; err.hidden = true;
+    fetch(f.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) }).then(function () {
+      f.querySelectorAll("label, button").forEach(function (el) { el.style.display = "none"; });
+      f.querySelector(".pform-done").hidden = false;
+      // Cloudflare Web Analytics counts page views by path: show a sent request there as /go/preview-sent (then put the address back).
+      try { var here = location.href; history.pushState(null, "", f.dataset.sent); history.replaceState(null, "", here); } catch (x) {}
+    }, function () { btn.disabled = false; err.hidden = false; });
+  });
+});
+</script>
 </body>
 </html>

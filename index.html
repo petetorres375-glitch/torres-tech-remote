@@ -90,13 +90,25 @@
 }
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Design and setup are free. You pay $10 per month for hosting and updates, or $100 per year (2 months free). Up to 3 free previews before you pay. For several locations or employees, request a custom quote here."}}, {"@type": "Question", "name": "Why pay monthly when free card apps exist?", "acceptedAnswer": {"@type": "Answer", "text": "With most free apps, you design and update the card yourself. Here I make it for you, and hosting includes unlimited changes to your hours, prices, photos and links."}}, {"@type": "Question", "name": "Which languages can my card show?", "acceptedAnswer": {"@type": "Answer", "text": "Up to 3 of 25 languages, like Spanish, Portuguese, Chinese, Japanese and Arabic. See the full list."}}, {"@type": "Question", "name": "Do my customers need to download an app?", "acceptedAnswer": {"@type": "Answer", "text": "No. The card opens from its link or QR code. Customers can also save it to their home screen like an app, no app store. On Android, open it in Chrome and tap Add to home screen, then Install. On iPhone or iPad, open it in Safari, tap Share, then Add to Home Screen. See the steps."}}, {"@type": "Question", "name": "Can customers book, order or get a quote from my card?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your card’s main button, like Book now, Order online or Get a quote, opens the booking, ordering or quote page you already use, such as Square, Booksy, OpenTable or DoorDash. Or it can call, text or WhatsApp you. It works for barbers and salons, cafés and restaurants, contractors, pest control and more."}}, {"@type": "Question", "name": "Can I change my hours or prices later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hosting includes unlimited changes to your hours, prices, photos and links. Your QR code never changes, so printed codes keep working."}}, {"@type": "Question", "name": "How do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Card accepted online and in person. Cash in person for yearly plans. After you approve your free preview, pay online with the payment links."}}, {"@type": "Question", "name": "Can one card cover several locations?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. One card lists every location, each with its own address, directions, phone number and hours. Each location can also have its own QR code, so a customer who scans it at that location lands on that location. See the examples."}}, {"@type": "Question", "name": "Can each of my employees have their own card?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each employee receives an individual card with their name, photo and contact details. One office card lists the entire team, and each person can be assigned to the location where they work."}}, {"@type": "Question", "name": "How much does it cost for several locations or employees?", "acceptedAnswer": {"@type": "Answer", "text": "Each business is different, so we provide a custom quote based on your number of locations and employees. Setup is free. The business pays for all the cards. Request a quote."}}, {"@type": "Question", "name": "What happens when we add or lose an employee?", "acceptedAnswer": {"@type": "Answer", "text": "You can add people at any time and they are billed for the rest of that year. If someone leaves, you can give their place to a new person at no charge. Please tell us by the 1st of the month, and we make the change that week."}}, {"@type": "Question", "name": "What if one of my locations is a franchise?", "acceptedAnswer": {"@type": "Answer", "text": "A location owned by another business is a separate customer with its own card and its own bill. It can link back to your main card if you both agree."}}, {"@type": "Question", "name": "Who can order a card?", "acceptedAnswer": {"@type": "Answer", "text": "In-person service in the Ironbound, Newark NJ; online orders available in the US and its territories, and to US citizens abroad paying with a US card or bank account."}}]}</script>
+<style>
+.pform{display:grid;gap:10px;max-width:440px;margin:24px 0 14px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:18px;text-align:left;scroll-margin-top:90px}
+.cta-band .pform{margin-inline:auto}
+.pform-title{font-size:18px;color:var(--ink)}
+.pform label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--ink)}
+.pform input:not([type=checkbox]){font:inherit;font-size:16px;font-weight:400;width:100%;padding:11px 12px;border:1.5px solid #d3dae6;border-radius:10px}
+.pform .pform-ok{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.pform-ok input{width:18px;height:18px;flex:none}
+.pform p{margin:0;font-size:14px}
+.pform-err{color:#b91c1c}
+.pform-done{font-weight:700;color:var(--ink)}
+</style>
 </head>
 <body id="top" class="no-js">
 <script>document.body.classList.remove("no-js")</script>
 <nav class="top"><div class="wrap nav">
 <a class="brand" href="/"><img alt="TTR" src="/img/ttr-monogram.webp" width="61" height="40"/> Torres Tech Remote</a>
 <div class="links"><a href="#card">What's on your card</a><a href="#clients">Real cards</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
-<div class="nav-r"><span class="lang"><b aria-current="page">EN</b> · <a hreflang="es" lang="es" href="/es/">ES</a> · <a hreflang="pt-PT" lang="pt-PT" href="/pt/">PT</a></span><a class="btn btn-p btn-sm" href="/go/preview.html" rel="noopener nofollow" target="_blank">Free preview</a></div>
+<div class="nav-r"><span class="lang"><b aria-current="page">EN</b> · <a hreflang="es" lang="es" href="/es/">ES</a> · <a hreflang="pt-PT" lang="pt-PT" href="/pt/">PT</a></span><a class="btn btn-p btn-sm" href="#preview-form">Free preview</a></div>
 </div></nav>
 <main>
 <header class="hero"><div class="wrap hero-g">
@@ -104,8 +116,8 @@
 <span class="pill"><i></i> Digital business cards · Newark, NJ · online across the U.S.</span>
 <h1>A business card your customers <em>keep on their phone.</em></h1>
 <p class="lead">One link and one QR code for your shop. Customers call, text, WhatsApp or email you in one tap and save you to their contacts. Your card opens in your customer's own phone language, and they can tap to switch. We design it, host it and keep it up to date. You never touch an app.</p>
+<form class="pform" id="preview-form" method="post" target="_blank" data-sent="/go/preview-sent" action="https://docs.google.com/forms/d/e/1FAIpQLSe9Xucx4KqaCHqp62Z2TmA3tRwI-O77IjmjcrV0r4tRnrTgDQ/formResponse"><b class="pform-title">Get your free preview</b><label>Your name<input name="entry.2093905100" type="text" autocomplete="name" required/></label><label>Business name<input name="entry.1516198487" type="text" autocomplete="organization" required/></label><label>Business phone<input name="entry.451547875" type="tel" autocomplete="tel" required/></label><label>Business email<input name="entry.1128627022" type="email" autocomplete="email" required/></label><label class="pform-ok"><input type="checkbox" name="entry.839754311" value="I understand and agree" required/><span>I understand the preview is free (up to 3 free previews) and I only pay if I approve my card.</span></label><button class="btn btn-p" type="submit">Send</button><p class="pform-err" role="alert" hidden>That did not send. Check your connection and try again, or call (201) 772-2106.</p><p class="pform-done" role="status" hidden>Thank you! Your request was sent. Pedro will be in touch.</p></form>
 <div class="cta">
-<a class="btn btn-p" href="/go/preview.html" rel="noopener nofollow" target="_blank">Get my free preview →</a>
 <a class="btn btn-s" href="https://cards.torrestechremote.com/navalha-barber-co/" rel="noopener" target="_blank">See the demo card</a>
 </div>
 <div class="cta-2">
@@ -293,7 +305,7 @@
 <h2>Hi, I’m Pedro.</h2>
 <p>I run Torres Tech Remote from the Ironbound, Newark. I make every card myself, and in the Ironbound I can come by your shop to set it up with you.</p>
 <p>Send me your business name and I’ll make you a free preview and send you a link to review. You only pay if you like it.</p>
-<div class="cta"><a class="btn btn-p" href="/go/preview.html" rel="noopener nofollow" target="_blank">Fill in the form →</a><a class="btn btn-s touch-only" href="mailto:pedro_torres@torrestechremote.com">Email Pedro</a><a class="btn btn-s desk-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pedro_torres@torrestechremote.com" target="_blank" rel="noopener">Email Pedro</a></div>
+<div class="cta"><a class="btn btn-p" href="#preview-form">Fill in the form →</a><a class="btn btn-s touch-only" href="mailto:pedro_torres@torrestechremote.com">Email Pedro</a><a class="btn btn-s desk-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pedro_torres@torrestechremote.com" target="_blank" rel="noopener">Email Pedro</a></div>
 <p class="deskphone emailline">Email pedro_torres@torrestechremote.com</p>
 <p class="desk-only fine">Opens in Gmail. Not on Gmail? Copy the address above.</p>
 <div class="cred"><img src="/comptia-a-certification.7.png" alt="CompTIA A+ Certified" width="52" height="52" loading="lazy"/><div><b>CompTIA A+ Certified</b><span>Certified IT technician. I set up and look after your card myself.</span></div></div>
@@ -312,7 +324,7 @@
 <div class="tag">Hosting &amp; updates</div>
 <div class="big">$10<small> /month</small></div><div class="note">or <b>$100 per year</b>, 2 months free</div>
 <ul class="ticks"><li>Hosting and security updates</li><li>Unlimited changes to your hours, prices, photos and links</li><li>Your QR code never changes, so printed codes keep working</li></ul>
-<a class="btn btn-p" href="/go/preview.html" rel="noopener nofollow" target="_blank">Get my free preview →</a>
+<a class="btn btn-p" href="#preview-form">Get my free preview →</a>
 </div>
 </div>
 <details class="order" id="order">
@@ -377,8 +389,8 @@
 <div class="cta-band">
 <h2>See your card before you pay.</h2>
 <p>Call, email or fill in a short form, and we’ll make you a free preview. Up to 3 free previews. You only pay when you’re happy with it.</p>
+<form class="pform" id="preview-form-2" method="post" target="_blank" data-sent="/go/preview-sent" action="https://docs.google.com/forms/d/e/1FAIpQLSe9Xucx4KqaCHqp62Z2TmA3tRwI-O77IjmjcrV0r4tRnrTgDQ/formResponse"><b class="pform-title">Get your free preview</b><label>Your name<input name="entry.2093905100" type="text" autocomplete="name" required/></label><label>Business name<input name="entry.1516198487" type="text" autocomplete="organization" required/></label><label>Business phone<input name="entry.451547875" type="tel" autocomplete="tel" required/></label><label>Business email<input name="entry.1128627022" type="email" autocomplete="email" required/></label><label class="pform-ok"><input type="checkbox" name="entry.839754311" value="I understand and agree" required/><span>I understand the preview is free (up to 3 free previews) and I only pay if I approve my card.</span></label><button class="btn btn-p" type="submit">Send</button><p class="pform-err" role="alert" hidden>That did not send. Check your connection and try again, or call (201) 772-2106.</p><p class="pform-done" role="status" hidden>Thank you! Your request was sent. Pedro will be in touch.</p></form>
 <div class="cta">
-<a class="btn btn-p" href="/go/preview.html" rel="noopener nofollow" target="_blank">Get my free preview →</a>
 <a class="btn btn-s" href="https://cards.torrestechremote.com/navalha-barber-co/" rel="noopener" target="_blank">See the demo card</a>
 </div>
 <div class="cta-2">
@@ -473,5 +485,21 @@
 
 </script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "c60da00970ce404fbd115d07cfea6c99"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
+<script>
+// Preview request form: answers go to the same Google Form (and Sheet) as before, without leaving the page.
+document.querySelectorAll(".pform").forEach(function (f) {
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var btn = f.querySelector("button"), err = f.querySelector(".pform-err");
+    btn.disabled = true; err.hidden = true;
+    fetch(f.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) }).then(function () {
+      f.querySelectorAll("label, button").forEach(function (el) { el.style.display = "none"; });
+      f.querySelector(".pform-done").hidden = false;
+      // Cloudflare Web Analytics counts page views by path: show a sent request there as /go/preview-sent (then put the address back).
+      try { var here = location.href; history.pushState(null, "", f.dataset.sent); history.replaceState(null, "", here); } catch (x) {}
+    }, function () { btn.disabled = false; err.hidden = false; });
+  });
+});
+</script>
 </body>
 </html>

@@ -350,6 +350,9 @@ def main_new(live=False):
             copy = load(os.path.join(SEO, "copy", f"{lang}.json"))
             out = build_page_new_html(lang, page, copy, niche["pages"])
             dest = os.path.join(ROOT, page["path"], "index.html" if live else "index-new.html")
+            if live:
+                import preview_form
+                out = preview_form.add(out, {"en": "en", "es": "es", "pt-PT": "pt"}[lang])
             with open(dest, "w", encoding="utf-8") as f:
                 f.write(out)
             print("built", dest)

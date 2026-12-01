@@ -505,5 +505,9 @@ if "--stdout" in sys.argv:
 live = "--live" in sys.argv
 out = root / ("index.html" if live else "index-new.html")
 import gmail_buttons, faq_schema  # noqa: E402
-out.write_text(faq_schema.add(gmail_buttons.add(HEAD + BODY)), encoding="utf-8")
+page = faq_schema.add(gmail_buttons.add(HEAD + BODY))
+if live:
+    import preview_form  # noqa: E402
+    page = preview_form.add(page, "en")
+out.write_text(page, encoding="utf-8")
 print("wrote", out, out.stat().st_size, "bytes")

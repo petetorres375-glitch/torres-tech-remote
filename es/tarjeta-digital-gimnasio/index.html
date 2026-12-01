@@ -63,20 +63,32 @@
 .pl{position:absolute;top:12px;left:12px;z-index:2;background:#fff;color:var(--orange-text);font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1;padding:7px 12px;border-radius:999px;box-shadow:0 3px 10px rgba(15,23,42,.18)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo consigo que las personas que visitan mi gimnasio reserven una clase?", "acceptedAnswer": {"@type": "Answer", "text": "Déles un siguiente paso fácil. Un código QR en su recepción o en su volante abre su tarjeta, y con un toque abren su página de reservas, le llaman o le escriben, o guardan su contacto. La tarjeta no reemplaza su sistema de reservas, lleva a la gente hasta allí más rápido."}}, {"@type": "Question", "name": "¿Cómo evito que mis clientes pierdan mi número?", "acceptedAnswer": {"@type": "Answer", "text": "Pídales que toquen Guardar contacto en su tarjeta. Su gimnasio queda directo en los contactos de su teléfono, y no necesitan una tarjeta de papel ni su Instagram."}}, {"@type": "Question", "name": "¿Qué es una tarjeta de presentación digital?", "acceptedAnswer": {"@type": "Answer", "text": "Es una página web corta hecha para el teléfono. Se abre con un enlace o un código QR, no hay que descargar nada y se puede agregar a la pantalla de inicio como una aplicación."}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "El diseño y la instalación son gratis. Después son $10 al mes o $100 al año. Usted ve una vista previa antes de pagar."}}, {"@type": "Question", "name": "¿Puede usar la aplicación de reservas que ya tiene mi gimnasio?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El botón principal puede abrir su página de reservas, clases o membresías. La tarjeta no reemplaza ese sistema, lleva a la gente hasta allí."}}, {"@type": "Question", "name": "¿Cómo ponen mis miembros la tarjeta en su teléfono?", "acceptedAnswer": {"@type": "Answer", "text": "En un iPhone o en un teléfono Android, pueden agregar la tarjeta a la pantalla de inicio para que se abra como una aplicación, y guardar su contacto en un toque. Le enviamos por correo instrucciones sencillas paso a paso para iPhone y Android para que las comparta con sus miembros, y podemos guiarle por teléfono o videollamada."}}, {"@type": "Question", "name": "¿Mis coaches y entrenadores pueden tener su propia tarjeta?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cada coach o entrenador puede tener su propia tarjeta al mismo precio que la suya, y la piden ellos mismos. También podemos hacer una tarjeta por sucursal. Para varias sucursales o una tarjeta de equipo le damos una cotización a su medida, y el negocio paga todas las tarjetas."}}, {"@type": "Question", "name": "¿Quién hace los cambios?", "acceptedAnswer": {"@type": "Answer", "text": "Nosotros, como su concierge. Nos envía un correo con lo que quiere cambiar, como el horario de una clase, un precio, una foto o una promoción, y lo actualizamos."}}, {"@type": "Question", "name": "¿Qué idiomas ofrece?", "acceptedAnswer": {"@type": "Answer", "text": "Ofrecemos 25 idiomas, entre ellos español, portugués, chino, japonés y árabe. Cada tarjeta muestra hasta 3, y cada visitante ve el que coincide con el idioma de su teléfono."}}]}</script>
+<style>
+.pform{display:grid;gap:10px;max-width:440px;margin:24px 0 14px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:18px;text-align:left;scroll-margin-top:90px}
+.cta-band .pform{margin-inline:auto}
+.pform-title{font-size:18px;color:var(--ink)}
+.pform label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--ink)}
+.pform input:not([type=checkbox]){font:inherit;font-size:16px;font-weight:400;width:100%;padding:11px 12px;border:1.5px solid #d3dae6;border-radius:10px}
+.pform .pform-ok{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.pform-ok input{width:18px;height:18px;flex:none}
+.pform p{margin:0;font-size:14px}
+.pform-err{color:#b91c1c}
+.pform-done{font-weight:700;color:var(--ink)}
+</style>
 </head>
 <body id="top">
 <nav class="top"><div class="wrap nav">
 <a class="brand" href="/es/"><img alt="TTR" src="/img/ttr-monogram.webp" width="61" height="40"/> Torres Tech Remote</a>
 <div class="links"><a href="/es/#card">Su tarjeta</a><a href="/es/#clients">Tarjetas reales</a><a href="/es/#how">Cómo funciona</a><a href="/es/#pricing">Precios</a><a href="/es/#faq">Preguntas</a></div>
-<div class="nav-r"><span class="lang"><a hreflang="en" lang="en" href="/digital-business-card-for-gyms/">EN</a> · <b aria-current="page">ES</b> · <a hreflang="pt-PT" lang="pt-PT" href="/pt/cartao-digital-ginasio/">PT</a></span><a class="btn btn-p btn-sm" href="/go/preview-es.html" rel="noopener nofollow" target="_blank">Vista previa gratis</a></div>
+<div class="nav-r"><span class="lang"><a hreflang="en" lang="en" href="/digital-business-card-for-gyms/">EN</a> · <b aria-current="page">ES</b> · <a hreflang="pt-PT" lang="pt-PT" href="/pt/cartao-digital-ginasio/">PT</a></span><a class="btn btn-p btn-sm" href="#preview-form">Vista previa gratis</a></div>
 </div></nav>
 <main>
 <header class="hero"><div class="wrap gh">
 <span class="pill"><i></i> Para gimnasios y estudios de fitness</span>
 <h1>Tarjeta de presentación digital para su gimnasio</h1>
 <p class="lead">Una tarjeta de presentación digital para gimnasios es un enlace y un código QR. Alguien escanea el código QR en su recepción o en un volante, y en un toque puede reservar una clase, escribirle, llamarle o guardar su número.</p>
+<form class="pform" id="preview-form" method="post" target="_blank" data-sent="/go/preview-es-sent" action="https://docs.google.com/forms/d/e/1FAIpQLScDyj7xsNEY3DBLDp5y_NnzQwlPdLnkK-IpMWxir2WLx-Osew/formResponse"><b class="pform-title">Pida su vista previa gratis</b><label>Su nombre<input name="entry.2093905100" type="text" autocomplete="name" required/></label><label>Nombre del negocio<input name="entry.1516198487" type="text" autocomplete="organization" required/></label><label>Teléfono del negocio<input name="entry.451547875" type="tel" autocomplete="tel" required/></label><label>Correo electrónico del negocio<input name="entry.1128627022" type="email" autocomplete="email" required/></label><label class="pform-ok"><input type="checkbox" name="entry.839754311" value="Entiendo y acepto" required/><span>Entiendo que la vista previa es gratis (hasta 3 vistas previas gratis) y que solo pago si apruebo mi tarjeta.</span></label><button class="btn btn-p" type="submit">Enviar</button><p class="pform-err" role="alert" hidden>No se pudo enviar. Revise su conexión e inténtelo de nuevo, o llame al (201) 772-2106.</p><p class="pform-done" role="status" hidden>¡Gracias! Su solicitud fue enviada. Pedro se pondrá en contacto con usted.</p></form>
 <div class="cta">
-<a class="btn btn-p" href="/go/preview-es.html" rel="noopener nofollow" target="_blank">Quiero mi vista previa gratis →</a>
 <a class="btn btn-s" href="#example">Ver la tarjeta de demostración</a>
 </div>
 <div class="cta-2">
@@ -113,7 +125,7 @@
 </div></section>
 <section class="gsec soft"><div class="wrap center">
 <h2>Precio</h2>
-<div class="gcards"><div class="gcard"><h3>Una tarjeta</h3><p class="gprice">$10 al mes</p><p>o $100 al año, que son dos meses gratis. Para un negocio.</p><a class="btn btn-p" href="/go/preview-es.html" rel="noopener nofollow" target="_blank">Pedir mi vista previa gratis</a></div><div class="gcard"><h3>Coaches y entrenadores</h3><p class="gprice">$10 al mes</p><p>o $100 al año. Cada coach o entrenador puede tener su propia tarjeta, con sus propios datos de contacto. La piden ellos mismos.</p><a class="btn btn-p" href="/go/preview-es.html" rel="noopener nofollow" target="_blank">Pedir mi vista previa gratis</a></div><div class="gcard"><h3>Varias sucursales</h3><p class="gprice">Cotización a su medida</p><p>Un enlace y un código QR para cada sucursal. El negocio paga todas las tarjetas.</p><a class="btn btn-p" href="https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform" rel="noopener nofollow" target="_blank">Pedir una cotización</a></div></div>
+<div class="gcards"><div class="gcard"><h3>Una tarjeta</h3><p class="gprice">$10 al mes</p><p>o $100 al año, que son dos meses gratis. Para un negocio.</p><a class="btn btn-p" href="#preview-form">Pedir mi vista previa gratis</a></div><div class="gcard"><h3>Coaches y entrenadores</h3><p class="gprice">$10 al mes</p><p>o $100 al año. Cada coach o entrenador puede tener su propia tarjeta, con sus propios datos de contacto. La piden ellos mismos.</p><a class="btn btn-p" href="#preview-form">Pedir mi vista previa gratis</a></div><div class="gcard"><h3>Varias sucursales</h3><p class="gprice">Cotización a su medida</p><p>Un enlace y un código QR para cada sucursal. El negocio paga todas las tarjetas.</p><a class="btn btn-p" href="https://docs.google.com/forms/d/e/1FAIpQLSenglfDQ0WaNQpeYR2ZBD-Y4AP6W5HduUZSNqFPebuN1tnx-Q/viewform" rel="noopener nofollow" target="_blank">Pedir una cotización</a></div></div>
 <div class="talk talk-box"><p><b>¿Prefiere hablar?</b></p><div class="cta-2">
 <a class="btn btn-s btn-sm touch-only" href="tel:+12017722106">Llamar al (201) 772-2106</a>
 <a class="btn btn-s btn-sm touch-only" href="sms:+12017722106?&amp;body=Hola%20Pedro%2C%20me%20gustar%C3%ADa%20una%20vista%20previa%20gratis.%0ANombre%20del%20negocio%3A%20%0ANombre%3A%20%0AN%C3%BAmero%20de%20tel%C3%A9fono%3A%20">Escribir a Pedro</a>
@@ -137,8 +149,8 @@
 <div class="cta-band">
 <h2>Vea su tarjeta antes de pagar</h2>
 <p></p>
+<form class="pform" id="preview-form-2" method="post" target="_blank" data-sent="/go/preview-es-sent" action="https://docs.google.com/forms/d/e/1FAIpQLScDyj7xsNEY3DBLDp5y_NnzQwlPdLnkK-IpMWxir2WLx-Osew/formResponse"><b class="pform-title">Pida su vista previa gratis</b><label>Su nombre<input name="entry.2093905100" type="text" autocomplete="name" required/></label><label>Nombre del negocio<input name="entry.1516198487" type="text" autocomplete="organization" required/></label><label>Teléfono del negocio<input name="entry.451547875" type="tel" autocomplete="tel" required/></label><label>Correo electrónico del negocio<input name="entry.1128627022" type="email" autocomplete="email" required/></label><label class="pform-ok"><input type="checkbox" name="entry.839754311" value="Entiendo y acepto" required/><span>Entiendo que la vista previa es gratis (hasta 3 vistas previas gratis) y que solo pago si apruebo mi tarjeta.</span></label><button class="btn btn-p" type="submit">Enviar</button><p class="pform-err" role="alert" hidden>No se pudo enviar. Revise su conexión e inténtelo de nuevo, o llame al (201) 772-2106.</p><p class="pform-done" role="status" hidden>¡Gracias! Su solicitud fue enviada. Pedro se pondrá en contacto con usted.</p></form>
 <div class="cta">
-<a class="btn btn-p" href="/go/preview-es.html" rel="noopener nofollow" target="_blank">Quiero mi vista previa gratis →</a>
 <a class="btn btn-s" href="#example">Ver la tarjeta de demostración</a>
 </div>
 <div class="cta-2">
@@ -165,5 +177,21 @@
 </div></footer>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "c60da00970ce404fbd115d07cfea6c99"}' src="https://static.cloudflareinsights.com/beacon.min.js" defer></script><!-- End Cloudflare Web Analytics -->
 <script src="/home.js"></script>
+<script>
+// Preview request form: answers go to the same Google Form (and Sheet) as before, without leaving the page.
+document.querySelectorAll(".pform").forEach(function (f) {
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var btn = f.querySelector("button"), err = f.querySelector(".pform-err");
+    btn.disabled = true; err.hidden = true;
+    fetch(f.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) }).then(function () {
+      f.querySelectorAll("label, button").forEach(function (el) { el.style.display = "none"; });
+      f.querySelector(".pform-done").hidden = false;
+      // Cloudflare Web Analytics counts page views by path: show a sent request there as /go/preview-sent (then put the address back).
+      try { var here = location.href; history.pushState(null, "", f.dataset.sent); history.replaceState(null, "", here); } catch (x) {}
+    }, function () { btn.disabled = false; err.hidden = false; });
+  });
+});
+</script>
 </body>
 </html>
