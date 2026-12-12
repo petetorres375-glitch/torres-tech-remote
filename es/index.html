@@ -510,21 +510,22 @@
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "c60da00970ce404fbd115d07cfea6c99"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
 <script>
 // Preview request form: answers go to the same Google Form (and Sheet) as before, without leaving the page.
-// Where the visitor came from: a tagged link (?from=fb, ig, yt, li, qr, tt) or else the site that sent them. Kept for this visit only.
+// Where the visitor came from: a tagged link (?from=fb, ig, tt, google, yt, li, qr) or else the site that sent them. Kept for this visit only.
 var cameFrom = (function () {
-  var tags = { fb: "fb", ig: "ig", yt: "yt", li: "li", qr: "qr", tt: "other" };
+  var tags = { fb: "fb", ig: "ig", yt: "yt", li: "li", qr: "qr", tt: "tt", google: "gg" };
   var tag = tags[new URLSearchParams(location.search).get("from")] || "";
   if (!tag) {
-    var m = /^https?:\/\/([^\/]+\.)?(facebook\.com|fb\.com|instagram\.com|youtube\.com|youtu\.be|linkedin\.com|lnkd\.in)(\/|$)/.exec(document.referrer);
-    if (m) tag = { "facebook.com": "fb", "fb.com": "fb", "instagram.com": "ig", "youtube.com": "yt", "youtu.be": "yt", "linkedin.com": "li", "lnkd.in": "li" }[m[2]];
+    var m = /^https?:\/\/([^\/]+\.)?(facebook\.com|fb\.com|instagram\.com|youtube\.com|youtu\.be|linkedin\.com|lnkd\.in|tiktok\.com)(\/|$)/.exec(document.referrer);
+    if (m) tag = { "facebook.com": "fb", "fb.com": "fb", "instagram.com": "ig", "youtube.com": "yt", "youtu.be": "yt", "linkedin.com": "li", "lnkd.in": "li", "tiktok.com": "tt" }[m[2]];
   }
+  if (!tag && /^https?:\/\/(www\.)?google\.[a-z]{2,3}(\.[a-z]{2})?(\/|$)/.test(document.referrer)) tag = "gg";
   try { if (tag) sessionStorage.setItem("ttrFrom", tag); else tag = sessionStorage.getItem("ttrFrom") || ""; } catch (x) {}
   return tag;
 })();
 // The answers must match the choices of "How did you hear about us?" in each form, letter for letter.
-var heard = { en: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Flyer or QR code", other: "Other" },
-  es: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Volante o código QR", other: "Otro" },
-  pt: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Folheto ou código QR", other: "Outro" } };
+var heard = { en: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Flyer or QR code", gg: "Google", tt: "TikTok" },
+  es: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Volante o código QR", gg: "Google", tt: "TikTok" },
+  pt: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Folheto ou código QR", gg: "Google", tt: "TikTok" } };
 document.querySelectorAll(".pform").forEach(function (f) {
   f.addEventListener("submit", function (e) {
     e.preventDefault();
