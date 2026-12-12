@@ -179,12 +179,30 @@
 <script src="/home.js"></script>
 <script>
 // Preview request form: answers go to the same Google Form (and Sheet) as before, without leaving the page.
+// Where the visitor came from: a tagged link (?from=fb, ig, yt, li, qr, tt) or else the site that sent them. Kept for this visit only.
+var cameFrom = (function () {
+  var tags = { fb: "fb", ig: "ig", yt: "yt", li: "li", qr: "qr", tt: "other" };
+  var tag = tags[new URLSearchParams(location.search).get("from")] || "";
+  if (!tag) {
+    var m = /^https?:\/\/([^\/]+\.)?(facebook\.com|fb\.com|instagram\.com|youtube\.com|youtu\.be|linkedin\.com|lnkd\.in)(\/|$)/.exec(document.referrer);
+    if (m) tag = { "facebook.com": "fb", "fb.com": "fb", "instagram.com": "ig", "youtube.com": "yt", "youtu.be": "yt", "linkedin.com": "li", "lnkd.in": "li" }[m[2]];
+  }
+  try { if (tag) sessionStorage.setItem("ttrFrom", tag); else tag = sessionStorage.getItem("ttrFrom") || ""; } catch (x) {}
+  return tag;
+})();
+// The answers must match the choices of "How did you hear about us?" in each form, letter for letter.
+var heard = { en: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Flyer or QR code", other: "Other" },
+  es: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Volante o código QR", other: "Otro" },
+  pt: { fb: "Facebook", ig: "Instagram", yt: "YouTube", li: "LinkedIn", qr: "Folheto ou código QR", other: "Outro" } };
 document.querySelectorAll(".pform").forEach(function (f) {
   f.addEventListener("submit", function (e) {
     e.preventDefault();
     var btn = f.querySelector("button"), err = f.querySelector(".pform-err");
     btn.disabled = true; err.hidden = true;
-    fetch(f.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) }).then(function () {
+    var body = new URLSearchParams(new FormData(f)), lang = /preview-(es|pt)-sent/.exec(f.dataset.sent);
+    var source = heard[lang ? lang[1] : "en"][cameFrom];
+    if (source) body.set("entry.1708589220", source);
+    fetch(f.action, { method: "POST", mode: "no-cors", body: body }).then(function () {
       f.querySelectorAll("label, button").forEach(function (el) { el.style.display = "none"; });
       f.querySelector(".pform-done").hidden = false;
       // Cloudflare Web Analytics counts page views by path: show a sent request there as /go/preview-sent (then put the address back).
