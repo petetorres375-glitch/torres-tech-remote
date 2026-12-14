@@ -179,7 +179,7 @@ h3{font-weight:800}
 
 /* Pedro */
 .pedro-panel{display:flex;align-items:center;gap:clamp(24px,5vw,70px);padding:clamp(24px,5vw,54px);border:1px solid var(--line);border-radius:28px;background:var(--soft)}
-.pedro-portrait{width:clamp(160px,25vw,270px);aspect-ratio:1;object-fit:cover;border-radius:26px;flex-shrink:0;box-shadow:0 18px 42px rgba(15,23,42,.13)}
+.pedro-portrait{width:clamp(160px,25vw,270px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:26px;flex-shrink:0;box-shadow:0 18px 42px rgba(15,23,42,.13)}
 .pedro-panel h2{margin:0 0 14px}
 .pedro-panel p{font-size:clamp(16px,1.8vw,19px);line-height:1.7;color:var(--muted);max-width:660px;margin-bottom:12px}
 .pedro-panel .cta{margin-bottom:6px}
@@ -292,7 +292,7 @@ footer{background:#f8fafc;border-top:1px solid var(--line);padding:48px 0 36px;c
   .showcase-card.sc-center{width:min(88%,340px);height:380px;transform:none}
   .strip b{font-size:14px}
   .step-phone{height:350px}
-  .pedro-panel{flex-direction:column;align-items:flex-start}.pedro-portrait{width:170px}
+  .pedro-panel{flex-direction:column;align-items:flex-start}.pedro-portrait{width:170px;align-self:center}
   .cta-band{padding:36px 20px}.cta-band .btn{width:100%}
   .foot{grid-template-columns:1fr}
   .big{font-size:46px}
