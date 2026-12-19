@@ -1,0 +1,677 @@
+{
+ "niche": "bakeries",
+ "pages": {
+  "en": {
+   "path": "digital-business-card-for-bakeries",
+   "title": "Digital Business Card for Bakeries and Cafes | Torres Tech Remote",
+   "description": "A digital business card for bakeries and cafes. One link and one QR code: people see your menu and hours, order, call or save you in one tap. Free setup, free preview, $10 a month.",
+   "eyebrow": "For bakeries and cafes",
+   "h1": "A digital business card for your bakery",
+   "lede": "A digital business card for bakeries is one link and one QR code. Someone scans the QR code on your counter, your bag or your window, and in one tap they can see your menu and hours, order pickup, get directions or save your number.",
+   "buttons": [
+    [
+     "Made to match your bakery",
+     "We design it with your logo, your brand colors and a banner photo, in a light or night look."
+    ],
+    [
+     "Order button",
+     "The main button opens your own ordering page, like Toast, Square or your website. You can even use the ordering logo as the button."
+    ],
+    [
+     "Your menu",
+     "Show your menu as photos or a picture button, so people see what you sell before they walk in."
+    ],
+    [
+     "Hours, with today highlighted",
+     "Early opening, weekend hours, holiday changes. People always see today's hours first."
+    ],
+    [
+     "Promotions at the top",
+     "A holiday flavor, a toy drive, a catering offer or a flyer. It disappears on the date you choose."
+    ],
+    [
+     "Directions",
+     "Opens the map to your door."
+    ],
+    [
+     "Call or text",
+     "Your counter number, one tap away, for cake and catering orders."
+    ],
+    [
+     "A video at the top",
+     "Tap the banner and a short video of your bakery plays."
+    ],
+    [
+     "Instagram and Google review",
+     "One tap to follow your page, and one tap sends happy customers to your Google review page."
+    ],
+    [
+     "Save contact",
+     "Your bakery is in their phone, so they find you next week."
+    ]
+   ],
+   "example": {
+    "image": "img/feat-cafecitos-en.webp",
+    "alt": "Cafecitos Bakery digital business card, night mode",
+    "caption": "Cafecitos Bakery in Newark uses its logo as the banner, plus a menu, hours and a Toast order button."
+   },
+   "uses_title": "Where to put it",
+   "uses": [
+    "On a QR sign at your counter or register.",
+    "On flyers for holidays, events and catering."
+   ],
+   "why_title": "Why it works for bakeries",
+   "why": [
+    "You don't have to touch anything. We are your concierge: send us an email and we update your promotions, menu photos, hours and links.",
+    "Menus, flavors and holiday hours change all the time. We update the card for you instead of you reprinting signs.",
+    "People decide in the moment. A QR code at the counter or in the window turns a walk-by into an order or a visit.",
+    "The card doesn't replace your ordering system. It sends people to the one you already use, faster.",
+    "Customers who speak another language see your card in theirs. We offer 25 languages.",
+    "iPhone or Android, we help everyone get set up. We email you simple steps, with a link and QR code, so you and your customers can put the card on the home screen like an app and save your contact."
+   ],
+   "faq": [
+    [
+     "How do I get walk-by customers to order or visit?",
+     "Give them one easy next step. A QR code on your window or counter opens your card, and one tap opens your menu, your ordering page, the map or your phone number. The card doesn't replace your ordering system, it gets people to it faster."
+    ],
+    [
+     "How can customers see my menu and hours?",
+     "Both are on your card. Your menu shows as photos or a picture button, and your hours show with today highlighted, including holiday notes. When something changes, we update it."
+    ],
+    [
+     "What is a digital business card?",
+     "It is a short web page built for phones. People open it with a link or a QR code, nothing is downloaded, and it can be added to the home screen like an app."
+    ],
+    [
+     "How much does it cost?",
+     "Design and setup are free. After that it is $10 a month or $100 a year. You see a preview before you pay."
+    ],
+    [
+     "Can it use the ordering app my bakery already has?",
+     "Yes. The main button can open your Toast, Square or website ordering page. The card does not replace that system, it sends people to it."
+    ],
+    [
+     "How do my customers put it on their phone?",
+     "On an iPhone or an Android phone, they can add the card to the home screen so it opens like an app, and save your contact in one tap. We email you simple step-by-step instructions for iPhone and Android to share with your customers, and we can walk you through it by phone or video call."
+    ],
+    [
+     "Who makes the changes?",
+     "We do, like a concierge. Send us an email with what to change, such as a new flavor, a holiday hour, a photo or a promotion, and we update it."
+    ],
+    [
+     "Which languages does it support?",
+     "We offer 25 languages, including Spanish, Portuguese, Chinese, Japanese and Arabic. Each card shows up to 3 of them, and each visitor sees the one that matches their phone's language."
+    ]
+   ],
+   "not_text": "It is not a website, an ordering system or an online store, and there is nothing to download. It still lives on your phone's home screen like an app. Think of it as a website that skipped the line and went straight to the counter. Your card sends people to the tools you already use.",
+   "problem": {
+    "title": "How to get more people through your bakery door",
+    "text": [
+     "Someone walks past, smells the coffee and wonders if you're open. They look for your hours, your menu, your Instagram and it's too many steps, so they keep walking. Put a QR code on your window or counter instead. One scan shows your menu and hours, and one tap orders pickup, gets directions or saves your number.",
+     "The fastest way to turn a walk-by into a customer is to remove steps. This is one scan and one tap, with nothing to download."
+    ]
+   },
+   "button_photos": [
+    [
+     "Your brand",
+     "bak-brand",
+     false
+    ],
+    [
+     "Order button",
+     "bak-order",
+     true
+    ],
+    [
+     "Your menu",
+     "bak-menu",
+     true
+    ],
+    [
+     "Hours",
+     "bak-hours",
+     false
+    ],
+    [
+     "Promotions",
+     "bak-promo",
+     false
+    ],
+    [
+     "Directions",
+     "bak-directions",
+     true
+    ],
+    [
+     "Call and text",
+     "bak-textcall",
+     true
+    ],
+    [
+     "Video banner",
+     "bak-banner",
+     true
+    ],
+    [
+     "Follow us",
+     "bak-review",
+     true
+    ],
+    [
+     "Save contact",
+     "bak-save",
+     true
+    ]
+   ],
+   "use_photos": [
+    [
+     "Counter",
+     "bak-where-qr",
+     true
+    ],
+    [
+     "Flyers and posters",
+     "bak-where-flyer",
+     false
+    ]
+   ],
+   "step_photos": [
+    "step-1-chat",
+    "bak-step-2-preview",
+    "bak-step-3-live"
+   ],
+   "price_options": [
+    [
+     "One card",
+     "$10 a month",
+     "or $100 a year, which is two months free. For one business.",
+     "Get my free preview",
+     "/go/preview.html"
+    ],
+    [
+     "Extra cards",
+     "$10 a month",
+     "or $100 a year. A second owner or a catering contact can get their own card, with their own contact details. They order it themselves.",
+     "Get my free preview",
+     "/go/preview.html"
+    ],
+    [
+     "Multiple locations",
+     "Custom quote",
+     "A link and a QR code for each location. The business pays for all the cards.",
+     "Request a quote",
+     "QUOTE"
+    ]
+   ],
+   "copy_override": {
+    "phone_lead": "Two quick things your customers can do, on iPhone or Android.",
+    "phone_help": "Not sure how? We email you these steps to share with your customers, and we can walk you through them by phone or video call, from anywhere in the U.S.",
+    "steps": [
+     [
+      "Tell our assistant your details",
+      "Tap the chat bubble and tell it your name, phone, menu and the link where people already order, if you have one."
+     ],
+     [
+      "We show you your card",
+      "We build it and show it to you before you pay. If you want changes, we make them."
+     ],
+     [
+      "You share it",
+      "You get a link and a QR code to put on your counter, window, flyers or text messages."
+     ]
+    ],
+    "price_note": "Custom quotes are for multiple locations, where the business pays for all the cards. Setup is free."
+   },
+   "demo_label": "See a real card",
+   "footer_link": "Cards for bakeries"
+  },
+  "es": {
+   "path": "es/tarjeta-digital-panaderia",
+   "title": "Tarjeta digital para panaderías y cafeterías | Torres Tech Remote",
+   "description": "Tarjeta de presentación digital para panaderías y cafeterías. Un enlace y un código QR: ven su menú y horario, piden, llaman o lo guardan en un toque. Instalación gratis, $10 al mes.",
+   "eyebrow": "Para panaderías y cafeterías",
+   "h1": "Tarjeta de presentación digital para su panadería",
+   "lede": "Una tarjeta de presentación digital para panaderías es un enlace y un código QR. Alguien escanea el código QR en su mostrador, su bolsa o su vitrina, y en un toque puede ver su menú y horario, pedir para recoger, llegar con el mapa o guardar su número.",
+   "buttons": [
+    [
+     "Hecha a la medida de su panadería",
+     "La diseñamos con su logo, los colores de su marca y una foto de portada, en un estilo claro o de noche."
+    ],
+    [
+     "Botón de pedidos",
+     "El botón principal abre su propia página de pedidos, como Toast, Square o su sitio web. Hasta puede usar el logo del servicio como botón."
+    ],
+    [
+     "Su menú",
+     "Muestre su menú en fotos o en un botón con imagen, para que vean lo que vende antes de entrar."
+    ],
+    [
+     "Horario, con el día de hoy resaltado",
+     "Abre temprano, horario de fin de semana, cambios en días festivos. La gente siempre ve primero el horario de hoy."
+    ],
+    [
+     "Promociones arriba",
+     "Un sabor de temporada, una colecta de juguetes, una oferta de pedidos grandes o un volante. Desaparece en la fecha que usted elija."
+    ],
+    [
+     "Cómo llegar",
+     "Abre el mapa hasta su puerta."
+    ],
+    [
+     "Llamar o escribir",
+     "El número de su mostrador, a un toque, para pedidos de pasteles y de catering."
+    ],
+    [
+     "Un video arriba",
+     "Toque el banner y se reproduce un video corto de su panadería."
+    ],
+    [
+     "Instagram y reseña en Google",
+     "Un toque para seguir su página, y otro para que los clientes contentos lleguen directo a su página de reseñas de Google."
+    ],
+    [
+     "Guardar contacto",
+     "Su panadería queda en el teléfono de la persona, y la encuentra la semana siguiente."
+    ]
+   ],
+   "example": {
+    "image": "img/feat-cafecitos-es.webp",
+    "alt": "Tarjeta digital de Cafecitos Bakery, modo noche",
+    "caption": "Cafecitos Bakery, en Newark, usa su logo como banner, además de un menú, el horario y un botón de pedidos con Toast."
+   },
+   "uses_title": "Dónde ponerla",
+   "uses": [
+    "En un letrero con código QR en su mostrador o caja.",
+    "En volantes de temporada, eventos y pedidos grandes."
+   ],
+   "why_title": "Por qué sirve para panaderías",
+   "why": [
+    "Usted no tiene que tocar nada. Somos su concierge: nos envía un correo y actualizamos sus promociones, fotos del menú, horario y enlaces.",
+    "Los menús, los sabores y los horarios de los días festivos cambian todo el tiempo. Nosotros actualizamos la tarjeta en vez de que usted vuelva a imprimir letreros.",
+    "La gente decide en el momento. Un código QR en el mostrador o en la vitrina convierte a alguien que pasa caminando en un pedido o una visita.",
+    "La tarjeta no reemplaza su sistema de pedidos. Lleva a la gente más rápido al que usted ya usa.",
+    "Los clientes que hablan otro idioma ven su tarjeta en el suyo. Ofrecemos 25 idiomas.",
+    "iPhone o Android, ayudamos a todos a empezar. Le enviamos por correo pasos sencillos, con el enlace y el código QR, para que usted y sus clientes pongan la tarjeta en la pantalla de inicio como una aplicación y guarden su contacto."
+   ],
+   "faq": [
+    [
+     "¿Cómo consigo que quienes pasan frente a mi panadería pidan o entren?",
+     "Dándoles un paso fácil. Un código QR en su vitrina o mostrador abre su tarjeta, y con un toque abren su menú, su página de pedidos, el mapa o su número de teléfono. La tarjeta no reemplaza su sistema de pedidos, lleva a la gente a él más rápido."
+    ],
+    [
+     "¿Cómo pueden ver mis clientes el menú y el horario?",
+     "Los dos están en su tarjeta. El menú se muestra en fotos o en un botón con imagen, y el horario aparece con el día de hoy resaltado, con notas de días festivos. Cuando algo cambia, nosotros lo actualizamos."
+    ],
+    [
+     "¿Qué es una tarjeta de presentación digital?",
+     "Es una página web corta hecha para teléfonos. La gente la abre con un enlace o un código QR, no se descarga nada, y se puede agregar a la pantalla de inicio como una aplicación."
+    ],
+    [
+     "¿Cuánto cuesta?",
+     "El diseño y la instalación son gratis. Después son $10 al mes o $100 al año. Usted ve una vista previa antes de pagar."
+    ],
+    [
+     "¿Puede usar la aplicación de pedidos que ya tiene mi panadería?",
+     "Sí. El botón principal puede abrir su página de pedidos de Toast, Square o de su sitio web. La tarjeta no reemplaza ese sistema, lleva a la gente a él."
+    ],
+    [
+     "¿Cómo ponen mis clientes la tarjeta en su teléfono?",
+     "En un iPhone o en un teléfono Android pueden agregar la tarjeta a la pantalla de inicio para que se abra como una aplicación, y guardar su contacto en un toque. Le enviamos por correo instrucciones sencillas, paso a paso, para iPhone y Android, para que las comparta con sus clientes, y podemos guiarle por teléfono o videollamada."
+    ],
+    [
+     "¿Quién hace los cambios?",
+     "Nosotros, como un concierge. Nos envía un correo con lo que quiere cambiar, como un sabor nuevo, un horario festivo, una foto o una promoción, y lo actualizamos."
+    ],
+    [
+     "¿Qué idiomas ofrece?",
+     "Ofrecemos 25 idiomas, entre ellos español, portugués, chino, japonés y árabe. Cada tarjeta muestra hasta 3 de ellos, y cada visitante ve el que corresponde al idioma de su teléfono."
+    ]
+   ],
+   "not_text": "No es un sitio web, ni un sistema de pedidos, ni una tienda en línea, y no hay nada que descargar. Aun así vive en la pantalla de inicio de su teléfono como una aplicación. Piense en ella como un sitio web que se saltó la fila y fue directo al mostrador. Su tarjeta lleva a la gente a las herramientas que usted ya usa.",
+   "problem": {
+    "title": "Cómo lograr que más personas entren a su panadería",
+    "text": [
+     "Alguien pasa caminando, huele el café y se pregunta si está abierto. Busca su horario, su menú, su Instagram, y son demasiados pasos, así que sigue caminando. Ponga mejor un código QR en su vitrina o mostrador. Un escaneo muestra su menú y horario, y un toque pide para recoger, abre el mapa o guarda su número.",
+     "La forma más rápida de convertir a alguien que pasa en un cliente es quitar pasos. Esto es un escaneo y un toque, sin descargar nada."
+    ]
+   },
+   "button_photos": [
+    [
+     "Su marca",
+     "bak-brand",
+     false
+    ],
+    [
+     "Botón de pedidos",
+     "bak-order",
+     true
+    ],
+    [
+     "Su menú",
+     "bak-menu",
+     true
+    ],
+    [
+     "Horario",
+     "bak-hours",
+     false
+    ],
+    [
+     "Promociones",
+     "bak-promo",
+     false
+    ],
+    [
+     "Cómo llegar",
+     "bak-directions",
+     true
+    ],
+    [
+     "Llamar y escribir",
+     "bak-textcall",
+     true
+    ],
+    [
+     "Banner con video",
+     "bak-banner",
+     true
+    ],
+    [
+     "Síganos",
+     "bak-review",
+     true
+    ],
+    [
+     "Guardar contacto",
+     "bak-save",
+     true
+    ]
+   ],
+   "use_photos": [
+    [
+     "Mostrador",
+     "bak-where-qr",
+     true
+    ],
+    [
+     "Volantes y carteles",
+     "bak-where-flyer",
+     false
+    ]
+   ],
+   "step_photos": [
+    "step-1-chat",
+    "bak-step-2-preview",
+    "bak-step-3-live"
+   ],
+   "price_options": [
+    [
+     "Una tarjeta",
+     "$10 al mes",
+     "o $100 al año, que son dos meses gratis. Para un negocio.",
+     "Pedir mi vista previa gratis",
+     "/go/preview-es.html"
+    ],
+    [
+     "Tarjetas adicionales",
+     "$10 al mes",
+     "o $100 al año. Un segundo dueño o un contacto de catering puede tener su propia tarjeta, con sus propios datos de contacto. La piden ellos mismos.",
+     "Pedir mi vista previa gratis",
+     "/go/preview-es.html"
+    ],
+    [
+     "Varias sucursales",
+     "Cotización a su medida",
+     "Un enlace y un código QR para cada sucursal. El negocio paga todas las tarjetas.",
+     "Pedir una cotización",
+     "QUOTE"
+    ]
+   ],
+   "copy_override": {
+    "phone_lead": "Dos cosas rápidas que sus clientes pueden hacer, en iPhone o Android.",
+    "phone_help": "¿No está seguro de cómo? Le enviamos por correo estos pasos para que los comparta con sus clientes, y podemos guiarle por teléfono o videollamada, desde cualquier lugar de EE. UU.",
+    "steps": [
+     [
+      "Cuéntele sus datos a nuestro asistente",
+      "Toque la burbuja de chat y dígale su nombre, teléfono, menú y el enlace donde ya recibe pedidos, si lo tiene."
+     ],
+     [
+      "Le mostramos su tarjeta",
+      "Le preparamos su tarjeta y se la enseñamos antes de que pague. Si quiere cambios, los hacemos."
+     ],
+     [
+      "Usted la comparte",
+      "Recibe un enlace y un código QR para ponerlos en su mostrador, su vitrina, sus volantes o sus mensajes de texto."
+     ]
+    ],
+    "price_note": "Las cotizaciones a su medida son para varias sucursales, donde el negocio paga todas las tarjetas. La instalación es gratis."
+   },
+   "demo_label": "Ver una tarjeta real",
+   "footer_link": "Tarjetas para panaderías"
+  },
+  "pt-PT": {
+   "path": "pt/cartao-digital-padaria",
+   "title": "Cartão digital para padarias e cafés | Torres Tech Remote",
+   "description": "Cartão de visita digital para padarias e cafés. Uma ligação e um código QR: veem o seu menu e horário, encomendam, ligam ou guardam o contacto com um toque. Instalação grátis, $10 por mês.",
+   "eyebrow": "Para padarias e cafés",
+   "h1": "Cartão de visita digital para a sua padaria",
+   "lede": "Um cartão de visita digital para padarias é uma ligação e um código QR. Alguém lê o código QR no seu balcão, no saco ou na montra e, com um toque, pode ver o seu menu e horário, encomendar para levantar, chegar pelo mapa ou guardar o seu número.",
+   "buttons": [
+    [
+     "Feito à medida da sua padaria",
+     "Desenhamo-lo com o seu logótipo, as cores da sua marca e uma fotografia de capa, num estilo claro ou noturno."
+    ],
+    [
+     "Botão de encomendas",
+     "O botão principal abre a sua própria página de encomendas, como a Toast, a Square ou o seu site. Pode até usar o logótipo do serviço como botão."
+    ],
+    [
+     "O seu menu",
+     "Mostre o seu menu em fotografias ou num botão com imagem, para que vejam o que vende antes de entrar."
+    ],
+    [
+     "Horário, com o dia de hoje destacado",
+     "Abre cedo, horário de fim de semana, alterações nos feriados. As pessoas veem sempre primeiro o horário de hoje."
+    ],
+    [
+     "Promoções no topo",
+     "Um sabor de época, uma recolha de brinquedos, uma oferta para encomendas grandes ou um folheto. Desaparece na data que escolher."
+    ],
+    [
+     "Como chegar",
+     "Abre o mapa até à sua porta."
+    ],
+    [
+     "Ligar ou escrever",
+     "O número do seu balcão, a um toque, para encomendas de bolos e de catering."
+    ],
+    [
+     "Um vídeo no topo",
+     "Toque no banner e passa um vídeo curto da sua padaria."
+    ],
+    [
+     "Instagram e avaliação no Google",
+     "Um toque para seguir a sua página e outro para que os clientes satisfeitos cheguem direto à sua página de avaliações do Google."
+    ],
+    [
+     "Guardar contacto",
+     "A sua padaria fica no telemóvel da pessoa, e encontra-a na semana seguinte."
+    ]
+   ],
+   "example": {
+    "image": "img/feat-cafecitos-es.webp",
+    "alt": "Cartão digital da Cafecitos Bakery, modo noturno",
+    "caption": "A Cafecitos Bakery, em Newark, usa o seu logótipo como banner, além de um menu, o horário e um botão de encomendas com a Toast."
+   },
+   "uses_title": "Onde colocá-lo",
+   "uses": [
+    "Num cartaz com código QR no seu balcão ou caixa.",
+    "Em folhetos de época, eventos e encomendas grandes."
+   ],
+   "why_title": "Porque funciona para padarias",
+   "why": [
+    "Não tem de mexer em nada. Somos o seu concierge: envia-nos um e-mail e atualizamos as suas promoções, fotografias do menu, horário e ligações.",
+    "Os menus, os sabores e os horários dos feriados mudam a toda a hora. Nós atualizamos o cartão em vez de ter de reimprimir cartazes.",
+    "As pessoas decidem no momento. Um código QR no balcão ou na montra transforma quem passa a pé numa encomenda ou numa visita.",
+    "O cartão não substitui o seu sistema de encomendas. Leva as pessoas mais depressa ao que já usa.",
+    "Os clientes que falam outro idioma veem o seu cartão no deles. Oferecemos 25 idiomas.",
+    "iPhone ou Android, ajudamos todos a começar. Enviamos-lhe por e-mail passos simples, com a ligação e o código QR, para que o senhor e os seus clientes ponham o cartão no ecrã principal como uma aplicação e guardem o seu contacto."
+   ],
+   "faq": [
+    [
+     "Como consigo que quem passa pela minha padaria encomende ou entre?",
+     "Dando-lhes um passo fácil. Um código QR na montra ou no balcão abre o seu cartão e, com um toque, abrem o seu menu, a sua página de encomendas, o mapa ou o seu número de telefone. O cartão não substitui o seu sistema de encomendas, leva as pessoas até ele mais depressa."
+    ],
+    [
+     "Como podem os meus clientes ver o menu e o horário?",
+     "Ambos estão no seu cartão. O menu aparece em fotografias ou num botão com imagem, e o horário aparece com o dia de hoje destacado, com notas dos feriados. Quando algo muda, nós atualizamos."
+    ],
+    [
+     "O que é um cartão de visita digital?",
+     "É uma página web curta feita para telemóveis. As pessoas abrem-na com uma ligação ou um código QR, não se descarrega nada e pode ser adicionada ao ecrã principal como uma aplicação."
+    ],
+    [
+     "Quanto custa?",
+     "O design e a instalação são grátis. Depois são $10 por mês ou $100 por ano. Vê uma pré-visualização antes de pagar."
+    ],
+    [
+     "Pode usar a aplicação de encomendas que a minha padaria já tem?",
+     "Sim. O botão principal pode abrir a sua página de encomendas da Toast, da Square ou do seu site. O cartão não substitui esse sistema, leva as pessoas até ele."
+    ],
+    [
+     "Como põem os meus clientes o cartão no telemóvel?",
+     "Num iPhone ou num telemóvel Android podem adicionar o cartão ao ecrã principal para que abra como uma aplicação, e guardar o seu contacto com um toque. Enviamos-lhe por e-mail instruções simples, passo a passo, para iPhone e Android, para partilhar com os seus clientes, e podemos guiá-lo por telefone ou videochamada."
+    ],
+    [
+     "Quem faz as alterações?",
+     "Nós, como um concierge. Envia-nos um e-mail com o que quer mudar, como um sabor novo, um horário de feriado, uma fotografia ou uma promoção, e atualizamos."
+    ],
+    [
+     "Que idiomas oferece?",
+     "Oferecemos 25 idiomas, incluindo português, espanhol, chinês, japonês e árabe. Cada cartão mostra até 3 deles, e cada visitante vê o que corresponde ao idioma do seu telemóvel."
+    ]
+   ],
+   "not_text": "Não é um site, nem um sistema de encomendas, nem uma loja online, e não há nada para descarregar. Mesmo assim vive no ecrã principal do seu telemóvel como uma aplicação. Pense nele como um site que saltou a fila e foi direto ao balcão. O seu cartão leva as pessoas às ferramentas que já usa.",
+   "problem": {
+    "title": "Como fazer entrar mais pessoas na sua padaria",
+    "text": [
+     "Alguém passa a pé, sente o cheiro do café e fica a pensar se está aberto. Procura o horário, o menu, o Instagram, e são passos a mais, por isso continua a andar. Ponha antes um código QR na montra ou no balcão. Uma leitura mostra o seu menu e horário, e um toque encomenda para levantar, abre o mapa ou guarda o seu número.",
+     "A forma mais rápida de transformar quem passa num cliente é tirar passos. É uma leitura e um toque, sem descarregar nada."
+    ]
+   },
+   "button_photos": [
+    [
+     "A sua marca",
+     "bak-brand",
+     false
+    ],
+    [
+     "Botão de encomendas",
+     "bak-order",
+     true
+    ],
+    [
+     "O seu menu",
+     "bak-menu",
+     true
+    ],
+    [
+     "Horário",
+     "bak-hours",
+     false
+    ],
+    [
+     "Promoções",
+     "bak-promo",
+     false
+    ],
+    [
+     "Como chegar",
+     "bak-directions",
+     true
+    ],
+    [
+     "Ligar e mensagem",
+     "bak-textcall",
+     true
+    ],
+    [
+     "Banner com vídeo",
+     "bak-banner",
+     true
+    ],
+    [
+     "Siga-nos",
+     "bak-review",
+     true
+    ],
+    [
+     "Guardar contacto",
+     "bak-save",
+     true
+    ]
+   ],
+   "use_photos": [
+    [
+     "Balcão",
+     "bak-where-qr",
+     true
+    ],
+    [
+     "Folhetos e cartazes",
+     "bak-where-flyer",
+     false
+    ]
+   ],
+   "step_photos": [
+    "step-1-chat",
+    "bak-step-2-preview",
+    "bak-step-3-live"
+   ],
+   "price_options": [
+    [
+     "Um cartão",
+     "$10 por mês",
+     "ou $100 por ano, ou seja, dois meses grátis. Para um negócio.",
+     "Pedir a minha pré-visualização grátis",
+     "/go/preview-pt.html"
+    ],
+    [
+     "Cartões adicionais",
+     "$10 por mês",
+     "ou $100 por ano. Um segundo proprietário ou um contacto de catering pode ter o seu próprio cartão, com os seus próprios dados de contacto. Pedem-no eles próprios.",
+     "Pedir a minha pré-visualização grátis",
+     "/go/preview-pt.html"
+    ],
+    [
+     "Várias unidades",
+     "Orçamento à medida",
+     "Uma ligação e um código QR para cada unidade. O negócio paga todos os cartões.",
+     "Pedir um orçamento",
+     "QUOTE"
+    ]
+   ],
+   "copy_override": {
+    "phone_lead": "Duas coisas rápidas que os seus clientes podem fazer, em iPhone ou Android.",
+    "phone_help": "Não tem a certeza de como fazer? Enviamos-lhe estes passos por e-mail para partilhar com os seus clientes, e podemos guiá-lo por telefone ou videochamada, a partir de qualquer ponto dos EUA.",
+    "steps": [
+     [
+      "Diga os seus dados ao nosso assistente",
+      "Toque no balão de chat e diga-lhe o seu nome, telefone, menu e a ligação onde já recebe encomendas, se tiver."
+     ],
+     [
+      "Mostramos-lhe o seu cartão",
+      "Preparamos o seu cartão e mostramo-lo antes de pagar. Se quiser alterações, fazemo-las."
+     ],
+     [
+      "Partilha-o",
+      "Recebe uma ligação e um código QR para colocar no balcão, na montra, nos folhetos ou nas mensagens de texto."
+     ]
+    ],
+    "price_note": "Os orçamentos à medida são para várias unidades, onde o negócio paga todos os cartões. A instalação é grátis."
+   },
+   "demo_label": "Ver um cartão real",
+   "footer_link": "Cartões para padarias"
+  }
+ }
+}

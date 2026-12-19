@@ -104,3 +104,39 @@ def add(html, lang):
     html = re.sub(r'href="/go/%s\.html"( rel="noopener nofollow")?( target="_blank")?' % t["go"], 'href="#preview-form"', html)
     assert "/go/%s.html" % t["go"] not in html
     return html.replace("</head>", CSS + "</head>", 1).replace("</body>", JS + "</body>", 1)
+
+
+CHAT = {
+    "en": dict(btn="Get my free preview →", title="Get your free preview",
+               a="Tap the <b>chat bubble</b> in the corner and tell our assistant your name, your business name, your phone and your email. It takes about a minute.",
+               vet="Veteran-owned? Tell the assistant.", call="Prefer a person? Call or text"),
+    "es": dict(btn="Quiero mi vista previa gratis →", title="Pida su vista previa gratis",
+               a="Toque la <b>burbuja de chat</b> en la esquina y dígale a nuestro asistente su nombre, el nombre de su negocio, su teléfono y su correo. Toma como un minuto.",
+               vet="¿Es veterano? Dígaselo al asistente.", call="¿Prefiere hablar con una persona? Llame o escriba al"),
+    "pt": dict(btn="Quero a minha pré-visualização grátis →", title="Peça a sua pré-visualização grátis",
+               a="Toque no <b>balão de chat</b> no canto e diga ao nosso assistente o seu nome, o nome do negócio, o telefone e o e-mail. Demora cerca de um minuto.",
+               vet="É veterano? Diga ao assistente.", call="Prefere falar com uma pessoa? Ligue ou envie mensagem para"),
+}
+
+
+def _chat_box(t, box_id):
+    return (f'<div class="pform chat-box" id="{box_id}"><b class="pform-title">{t["title"]}</b><p>{t["a"]}</p><p>{t["vet"]}</p>'
+            f'<p>{t["call"]} <a href="tel:+12017722106">(201) 772-2106</a>.</p></div>')
+
+
+def add_chat(html, lang="en"):
+    """Like the live gym pages since 2026-12-17: the free-preview buttons open the chat bubble (CallDirector widget +
+    chat-label.js) instead of a form, and the two "form" spots become short instructions.
+    The old add() above still writes the removed Google-Form version; do not use it for new pages."""
+    t = CHAT[lang]
+    btn = re.compile(r'<a class="btn btn-p" href="/go/preview(?:-es|-pt)?\.html" rel="noopener nofollow" target="_blank">%s</a>' % re.escape(t["btn"]))
+    found = list(btn.finditer(html))
+    assert len(found) >= 2, f"expected 2+ preview buttons, found {len(found)}"
+    for x, box_id in ((found[-1], "preview-form-2"), (found[0], "preview-form")):
+        html = html[:x.start()] + "</div>\n" + _chat_box(t, box_id) + '\n<div class="cta">' + html[x.end():]
+    html = html.replace('<div class="cta">\n</div>\n<div class="pform', '<div class="pform')
+    html = re.sub(r'href="/go/preview(?:-es|-pt)?\.html"( rel="noopener nofollow")?( target="_blank")?', 'href="#preview-form"', html)
+    assert not re.search(r"/go/preview(-es|-pt)?\.html", html)
+    scripts = ('<script src="https://app.calldirector.ai/widget.js" data-widget="73598327" async></script>\n'
+               '<script src="/chat-label.js" defer></script>')
+    return html.replace("</head>", CSS + "</head>", 1).replace("</body>", scripts + "</body>", 1)

@@ -66,7 +66,7 @@ def phone_html(copy):
 
 def options_html(copy):
     out = []
-    for title, price, desc, cta, link in copy["price_options"]:
+    for title, price, desc, cta, link in page.get("price_options", copy["price_options"]):
         quote = link == "QUOTE"
         href = copy.get("quote_url", QUOTE_URL) if quote else link
         extra = ' target="_blank" rel="noopener nofollow"' if quote else ""
@@ -197,16 +197,21 @@ PHOTO_LABELS = {
 }
 
 
-def buttons_with_photos(buttons, lang="en"):
+def buttons_with_photos(buttons, lang="en", custom=None):
+    """custom (optional, from the niche file): [[label, image name, fit], ...], one per button."""
     from PIL import Image
     out = []
     for i, (t, d) in enumerate(buttons):
-        alt_, name, fit = BUTTON_PHOTOS[i]
+        if custom:
+            label, name, fit = custom[i]
+        else:
+            alt_, name, fit = BUTTON_PHOTOS[i]
+            label = PHOTO_LABELS[lang][i]
         im = Image.open(os.path.join(ROOT, "img", "home", name + ".webp")).convert("RGB")
         w, h = im.size
         cls = "feature-photo feature-photo-fit" if fit else "feature-photo"
         bg = ' style="background:#%02x%02x%02x"' % im.getpixel((3, 3)) if fit else ""  # match the picture's own background
-        out.append(f'<div class="fc"><div class="{cls}"{bg}><span class="pl">{esc(PHOTO_LABELS[lang][i])}</span><img alt="" loading="lazy" height="{h}" width="{w}" src="/img/home/{name}.webp"/></div>'
+        out.append(f'<div class="fc"><div class="{cls}"{bg}><span class="pl">{esc(label)}</span><img alt="" loading="lazy" height="{h}" width="{w}" src="/img/home/{name}.webp"/></div>'
                    f'<h3>{esc(t)}</h3><p>{esc(d)}</p></div>')
     return "".join(out)
 
@@ -218,18 +223,23 @@ WHERE_LABELS = {
 }
 
 
-def uses_with_photos(uses, lang):
+def uses_with_photos(uses, lang, custom=None):
+    """custom (optional, from the niche file): [[label, image name, fit], ...], one per use."""
     from PIL import Image
     short = {"en": "en", "es": "es", "pt-PT": "pt"}[lang]
     photos = [("gym-where-qr", True), ("gym-where-poster", False), ("gym-where-text-" + short, True), ("gym-where-trainer", False)]
     out = []
     for i, text in enumerate(uses):
-        name, fit = photos[i]
+        if custom:
+            label, name, fit = custom[i]
+        else:
+            name, fit = photos[i]
+            label = WHERE_LABELS[lang][i]
         im = Image.open(os.path.join(ROOT, "img", "home", name + ".webp")).convert("RGB")
         w, h = im.size
         cls = "feature-photo feature-photo-fit" if fit else "feature-photo"
         bg = ' style="background:#%02x%02x%02x"' % im.getpixel((3, 3)) if fit else ""
-        out.append(f'<div class="fc"><div class="{cls}"{bg}><span class="pl">{esc(WHERE_LABELS[lang][i])}</span><img alt="" loading="lazy" height="{h}" width="{w}" src="/img/home/{name}.webp"/></div>'
+        out.append(f'<div class="fc"><div class="{cls}"{bg}><span class="pl">{esc(label)}</span><img alt="" loading="lazy" height="{h}" width="{w}" src="/img/home/{name}.webp"/></div>'
                    f'<h3>{esc(text)}</h3></div>')
     return "".join(out)
 
@@ -254,11 +264,11 @@ def why_cards(why, lang):
 STEP_PHOTOS = ["step-1-form", "gym-step-2-preview", "gym-step-3-live"]
 
 
-def steps_with_photos(steps):
+def steps_with_photos(steps, custom=None):
     from PIL import Image
     out = []
     for i, (title, desc) in enumerate(steps, 1):
-        name = STEP_PHOTOS[i - 1]
+        name = (custom or STEP_PHOTOS)[i - 1]
         w, h = Image.open(os.path.join(ROOT, "img", "home", name + ".webp")).size
         out.append(f'<div class="step"><div class="step-phone"><img alt="{esc(title)}" decoding="async" loading="lazy" height="{h}" width="{w}" src="/img/home/{name}.webp"/></div>'
                    f'<span class="step-num">{i}</span><h3>{esc(title)}</h3><p>{esc(desc)}</p></div>')
@@ -266,6 +276,7 @@ def steps_with_photos(steps):
 
 
 def build_page_new_html(lang, page, copy, pages):
+    copy = {**copy, **page.get("copy_override", {})}  # niche-specific wording over the shared wording
     url = f"{SITE}/{page['path']}/"
     faq = page["faq"]
     faq_json = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -299,7 +310,7 @@ def build_page_new_html(lang, page, copy, pages):
     phone = (f'<section class="gsec"><div class="wrap center"><h2>{esc(copy["phone_title"])}</h2><p class="sub">{esc(copy["phone_lead"])}</p>'
              f'<div class="gcards gphones">{"".join(cards)}</div><p class="ghelp">{esc(copy["phone_help"])}</p></div></section>')
     opts = []
-    for title, price, desc, cta, link in copy["price_options"]:
+    for title, price, desc, cta, link in page.get("price_options", copy["price_options"]):
         quote = link == "QUOTE"
         href = copy.get("quote_url", QUOTE_URL) if quote else link
         opts.append(f'<div class="gcard"><h3>{esc(title)}</h3><p class="gprice">{esc(price)}</p><p>{esc(desc)}</p>'
@@ -309,9 +320,9 @@ def build_page_new_html(lang, page, copy, pages):
         "nav_html": nav, "footer_html": foot, "contact_html": home_contact(lang, copy["cta_url"]), "talk_html": home_talk(lang), "problem_html": problem, "example_html": example, "phone_html": phone,
         "soft_buttons": "" if pr else "",
         "cta_url": esc(copy["cta_url"]), "sms_url": copy["sms_url"],
-        "buttons_html": buttons_with_photos(page["buttons"], lang),
-        "steps_html": steps_with_photos(copy["steps"]),
-        "uses_html": uses_with_photos(page["uses"], lang),
+        "buttons_html": buttons_with_photos(page["buttons"], lang, page.get("button_photos")),
+        "steps_html": steps_with_photos(copy["steps"], page.get("step_photos")),
+        "uses_html": uses_with_photos(page["uses"], lang, page.get("use_photos")),
         "why_html": why_cards(page["why"], lang),
         "price_html": "".join(f"<li>{esc(x)}</li>" for x in copy["price_lines"]),
         "options_html": "".join(opts),
@@ -324,7 +335,15 @@ def build_page_new_html(lang, page, copy, pages):
               "sms_label", "sms_hint", "price_note"):
         values[k] = esc(copy[k])
     tpl = open(os.path.join(SEO, "landing-new.html"), encoding="utf-8").read()
-    return render(tpl, values)
+    out = render(tpl, values)
+    if page.get("demo_label"):  # the shared header says "See the demo card"; a niche page may show a real client instead
+        out = re.sub(r">(See the demo card|Ver la tarjeta de demostración|Ver o cartão de demonstração)</a>", ">" + esc(page["demo_label"]) + "</a>", out)
+    if page.get("footer_link"):  # this niche's own link in the footer, after the gyms link
+        label = esc(page["footer_link"])
+        out = re.sub(r'(<a href="/(?:digital-business-card-for-gyms|es/tarjeta-digital-gimnasio|pt/cartao-digital-ginasio)/">[^<]*</a>)', lambda m: m.group(1) + f'<a href="/{page["path"]}/">{label}</a>', out, count=1)
+    if len(page["uses"]) < 4:  # fewer than four pictures: centre them instead of leaving a gap on the right
+        out = out.replace('class="gcards gfour"', 'class="gcards gfour gcenter"')
+    return out
 
 
 def update_sitemap(urls):
@@ -344,15 +363,18 @@ def update_sitemap(urls):
 
 def main_new(live=False):
     """Gym pages in the new look. Preview (default): <path>/index-new.html. --live writes index.html."""
+    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None  # e.g. --only bakeries: leave other niches' files alone
     for npath in sorted(glob.glob(os.path.join(SEO, "niches", "*.json"))):
         niche = load(npath)
+        if only and niche["niche"] != only:
+            continue
         for lang, page in niche["pages"].items():
             copy = load(os.path.join(SEO, "copy", f"{lang}.json"))
             out = build_page_new_html(lang, page, copy, niche["pages"])
             dest = os.path.join(ROOT, page["path"], "index.html" if live else "index-new.html")
-            if live:
-                import preview_form
-                out = preview_form.add(out, {"en": "en", "es": "es", "pt-PT": "pt"}[lang])
+            import preview_form  # the preview also gets the chat bubble hookup, so its buttons behave like the live page
+            out = preview_form.add_chat(out, {"en": "en", "es": "es", "pt-PT": "pt"}[lang])
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
             with open(dest, "w", encoding="utf-8") as f:
                 f.write(out)
             print("built", dest)
