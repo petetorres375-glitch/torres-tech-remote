@@ -397,4 +397,6 @@ nav.top.open .menu-btn span::after{top:0;transform:rotate(-45deg)}
   .brand{min-width:0;font-size:11.5px;line-height:1.15;gap:6px;white-space:normal}
   .brand img{height:30px;width:42px;flex:none}
   .nav-r .btn{flex:none;font-size:11.5px;padding:8px 9px}
+  /* Phones: when the top bar also has Book a call, drop the small Free preview button (the page and chat bubble still offer it). */
+  .nav-r .btn[href="#preview-form"]:has(+ .btn[href*="calendar.app.google"]){display:none}
 }
