@@ -18,3 +18,28 @@
     label.addEventListener("click", function () { bubble.click(); });
   }, 500);
 })();
+
+// "Free preview" buttons: open the chat right away (the bubble is the form), instead of only scrolling to the instructions.
+(function () {
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#preview-form"]');
+    if (!a) return;
+    var bubble = document.querySelector('[id^="ultra-fast-widget-bubble"]');
+    if (!bubble) return; // widget not loaded (blocked or slow): fall back to scrolling to the instructions
+    e.preventDefault();
+    bubble.click();
+    var nav = document.querySelector("nav.top");
+    if (nav) nav.classList.remove("open");
+  });
+})();
+
+// Phone menu button in the header.
+(function () {
+  var nav = document.querySelector("nav.top"), btn = document.querySelector(".menu-btn");
+  if (!nav || !btn) return;
+  function set(open) { nav.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); }
+  btn.addEventListener("click", function () { set(!nav.classList.contains("open")); });
+  nav.querySelectorAll(".links a").forEach(function (a) { a.addEventListener("click", function () { set(false); }); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+  window.addEventListener("resize", function () { if (window.innerWidth > 1100) set(false); });
+})();
