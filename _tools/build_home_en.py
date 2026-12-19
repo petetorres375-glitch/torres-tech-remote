@@ -472,7 +472,7 @@ BODY = f'''<body id="top" class="no-js">
 <footer><div class="wrap">
 <div class="foot">
 <div><a class="brand" href="/"><img alt="TTR" src="/img/ttr-monogram.webp" width="61" height="40"/> Torres Tech Remote</a><p>Digital Business Cards · Ironbound, Newark, NJ</p><div class="footer-social"><div aria-label="Torres Tech Remote social links" class="social-row">{SOCIAL}</div></div></div>
-<div><h3>Torres Tech Remote</h3><a href="/">Home</a><a href="/digital-business-card-for-gyms/">Cards for gyms</a><a href="mailto:pedro_torres@torrestechremote.com">Contact</a><a href="/tos.html">Terms</a><a href="/privacy.html">Privacy</a></div>
+<div><h3>Torres Tech Remote</h3><a href="/">Home</a><a href="/digital-business-card-for-gyms/">Cards for gyms</a><a href="/digital-business-card-for-bakeries/">Cards for bakeries</a><a href="mailto:pedro_torres@torrestechremote.com">Contact</a><a href="/tos.html">Terms</a><a href="/privacy.html">Privacy</a></div>
 <div><h3>Languages</h3><a href="/" aria-current="page">English</a><a hreflang="es" lang="es" href="/es/">Español</a><a hreflang="pt-PT" lang="pt-PT" href="/pt/">Português</a></div>
 </div>
 <div class="copy"><span>© 2026 Torres Tech Remote</span><span>Newark, NJ</span></div>
